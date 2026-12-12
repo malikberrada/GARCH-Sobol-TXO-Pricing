@@ -2,17 +2,18 @@
 
 **Abdelmalik Berrada** · Better-GARCH 0.7.0 · Python 3.12 · C++17 · Optional CUDA
 
-**Better-GARCH outperformed standard Sobol at every maturity from two to five trading sessions.** At 16,384 paths per price, its stratified Sobol estimator reduced numerical RMSE by **[59.37%](#better-garch-vs-standard-sobol)** across 96 synthetic option prices, from 0.347467 to 0.141191 index points.
+**Better-GARCH outperformed standard Sobol on synthetic options with two to five sessions to expiry. It also outperformed two GARCH benchmarks on TXO puts before smile correction.**
 
-Both estimators use the same two-component GARCH model. Better-GARCH allocates paths to specific stress scenarios and weights each scenario by its probability. Standard Sobol samples the stress events directly.
+- **[Numerical integration](#better-garch-vs-standard-sobol)** — At 16,384 paths per price, stratifying the stress scenarios reduced numerical RMSE by **59.37%** across 96 synthetic option prices. RMSE fell at each of the four maturities.
+- **[Market pricing](#better-garch-vs-garch-benchmarks)** — On 3,377 held-out TAIEX index put quotes, Better-GARCH reduced pricing RMSE by **50.37%** versus Heston–Nandi GARCH and **47.63%** versus the TXO adaptation of Hansen–Tong GARCH. After a common smile correction, both gains fell to about 0.1% and neither was statistically significant.
 
-The primary experiment compares two stratified estimators. Completing the Sobol net reduced numerical RMSE by **45.59%** compared with pairing Gaussian shocks with their opposites. On 3,377 held-out TAIEX index puts, the corresponding reduction after a common smile correction was **0.0257%**. The market confidence interval includes zero.
+The [primary experiment](#full-net-vs-antithetic-pairs) compares two stratified estimators. Completing the Sobol net reduced numerical RMSE by **45.59%** compared with pairing Gaussian shocks with their opposites.
 
 [Methods](docs/methods.md) · [Reproduction guide](docs/reproduction.md) · [Data sources](docs/data.md) · [Rapport complet en français](study/jcf070/reference/rapport_complet.md)
 
 ## Verify the results
 
-Clone the repository and recalculate the primary antithetic comparison and the TXO results from archived prices. This first check uses only the Python standard library. It verifies the readable CSVs and prepares the local files expected by the original pricing engine.
+Clone the repository and recalculate the full-net and antithetic estimates for the synthetic test and the corrected TXO prices. This first check uses only the Python standard library. It verifies the readable CSVs and prepares the local files expected by the original pricing engine.
 
 ```sh
 git clone https://github.com/malikberrada/GARCH-Sobol-TXO-Pricing.git
@@ -54,7 +55,7 @@ Add `--timing` to repeat the equal-time comparison or `--refit` to re-estimate t
 
 ### Better-GARCH vs. standard Sobol
 
-Both methods use scrambled Sobol points. Only Better-GARCH stratifies the stress scenarios. Each method uses 16,384 paths per price and 24 paired scrambles. The table reports numerical RMSE in index points against the same [reference prices](study/jcf070/reference/targets.csv).
+Both estimators use the same two-component GARCH model and scrambled Sobol points. Better-GARCH allocates paths to stress scenarios and weights each scenario by its probability. Standard Sobol samples stress events directly. Each method uses 16,384 paths per price and 24 paired scrambles. The table reports numerical RMSE in index points against the same [reference prices](study/jcf070/reference/targets.csv).
 
 | Sessions to expiry | Prices | Standard Sobol | Better-GARCH | RMSE reduction |
 |---|---:|---:|---:|---:|
@@ -68,6 +69,23 @@ Both methods use scrambled Sobol points. Only Better-GARCH stratifies the stress
 To verify the pooled reduction, use `100 × (1 − rmse_stratified / rmse_sobol)` on the [benchmark row](study/jcf070/reference/fixed.csv) with `reference=primary`, `budget=16384` and `steps=core`.
 
 In the separate eight-session test, standard Sobol was more accurate. This comparison measures numerical integration error at fixed model parameters.
+
+### Better-GARCH vs. GARCH benchmarks
+
+This retrospective test compares calibrated prices with closing bid–ask midpoints for 3,377 TXO put quotes across 207 trading days from January 2 to December 10, 2026. The options had one to five sessions to expiry. All models used the same test strikes. Calibration and forward estimation excluded both puts and calls at those strikes.
+
+| Smile correction | GARCH benchmark | Benchmark RMSE | Better-GARCH RMSE | RMSE reduction | Simultaneous 95% CI |
+|---|---|---:|---:|---:|---:|
+| Before | Heston–Nandi | 13.991274 | 6.944397 | **50.37%** | 36.18% to 61.40% |
+| Before | Hansen–Tong (TXO) | 13.259363 | 6.944397 | **47.63%** | 33.00% to 59.06% |
+| After | Heston–Nandi | 5.964964 | 5.959309 | 0.0948% | −0.4017% to 0.5889% |
+| After | Hansen–Tong (TXO) | 5.965281 | 5.959309 | 0.1001% | −0.3416% to 0.5399% |
+
+The [pricing errors](study/results_v7/main/v07/rmse.csv) are in index points. The [95% intervals](study/results_v7/main/v07/intervals.csv) account for five comparisons within each pricing mode using 10,000 paired bootstrap samples of five-session blocks.
+
+Both intervals lie above zero before correction and include zero after correction. Against its own one-speed variant, Better-GARCH reduced RMSE by 1.07% before correction (95% CI −0.71% to 2.82%). The contribution of the second variance component remains uncertain.
+
+To check the RMSE reductions from [individual quotes](study/results_v7/main/prices.csv), compare `TwoSpeed` with `HN` and `HT` using the `v07_raw_` columns before correction and `v07_common_` columns after correction. Compute each RMSE against `(bid + ask) / 2`, then calculate `100 × (1 − RMSE_TwoSpeed / RMSE_control)`.
 
 ### Full net vs. antithetic pairs
 
@@ -87,7 +105,7 @@ The [primary experiment](study/jcf070/protocol.json) holds the stress allocation
 
 **How far does the result extend?** Five-session prices account for 98.88% of the decrease in mean squared error. Removing them leaves a 17.60% RMSE reduction. At two and eight sessions, antithetic pairs have the lower point estimate at this budget. The timed trial depends on the host. Its interval includes zero.
 
-**What does the market study measure?** Both engines estimate same-close bid–ask midpoints on held-out strikes. The 2026 exercise is retrospective. The evidence does not establish superior market pricing by the full net or a reliable gain from the second variance component after smile correction.
+**Does completing the net improve market pricing?** Switching from antithetic pairs to the full net reduced pricing RMSE by 0.0257% after the common smile correction. The confidence interval includes zero. Both estimators use the same two-component GARCH model.
 
 [Fixed-budget estimates](study/jcf070/reference/fixed.csv) · [Timing](study/jcf070/reference/time.csv) · [Maturity influence](study/jcf070/reference/influence.csv) · [TXO intervals](study/results_v7/main/vs_v06.csv) · [Model controls](study/results_v7/main/v07/intervals.csv)
 
