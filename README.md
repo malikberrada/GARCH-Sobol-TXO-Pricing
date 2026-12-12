@@ -102,7 +102,7 @@ The [primary experiment](study/jcf070/protocol.json) holds the stress allocation
 
 **Why does the full net help?** Over the primary panel, the covariance of the first half with the continuation averages −0.081566 points². With the reflected half it averages +0.011151 points². This covariance difference accounts for **99.76% of the estimated variance gap**. The [decomposition](study/jcf070/reference/mechanism.csv) is evaluated separately at each price before averaging.
 
-**How far does the result extend?** Five-session prices account for 98.88% of the decrease in mean squared error. Removing them leaves a 17.60% RMSE reduction. At two and sessions, antithetic pairs have the lower point estimate at this budget. The timed trial depends on the host. Its interval includes zero.
+**How far does the result extend?** Five-session prices account for 98.88% of the decrease in mean squared error. Removing them leaves a 17.60% RMSE reduction. At two sessions, antithetic pairs have the lower point estimate at this budget. The timed trial depends on the host. Its interval includes zero.
 
 **Does completing the net improve market pricing?** Switching from antithetic pairs to the full net reduced pricing RMSE by 0.0257% after the common smile correction. The confidence interval includes zero. Both estimators use the same two-component GARCH model.
 
