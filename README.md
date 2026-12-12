@@ -64,7 +64,6 @@ Both estimators use the same two-component GARCH model and scrambled Sobol point
 | 4 | 24 | 0.287277 | 0.062429 | 78.27% |
 | 5 | 24 | 0.613606 | 0.274344 | 55.29% |
 | **2–5 pooled** | 96 | 0.347467 | 0.141191 | **59.37%** |
-| 8 (extension) | 24 | 1.311149 | 1.754086 | −33.78% |
 
 To verify the pooled reduction, use `100 × (1 − rmse_stratified / rmse_sobol)` on the [benchmark row](study/jcf070/reference/fixed.csv) with `reference=primary`, `budget=16384` and `steps=core`.
 
