@@ -1,16 +1,18 @@
-# Sobol integration for two-component GARCH option pricing
+# Better-GARCH option pricing with stratified Sobol integration
 
 **Abdelmalik Berrada** · Better-GARCH 0.7.0 · Python 3.12 · C++17 · Optional CUDA
 
-How should a pricing engine spend the second half of a Monte Carlo budget? This study compares two choices within each stress scenario of an asymmetric GARCH model. One reflects the Gaussian shocks of the first half. The other continues the scrambled Sobol net.
+**Better-GARCH outperformed standard Sobol at every maturity from two to five trading sessions.** At 16,384 paths per price, its stratified Sobol estimator reduced numerical RMSE by **[59.37%](#better-garch-vs-standard-sobol)** across 96 synthetic option prices, from 0.347467 to 0.141191 index points.
 
-At 16,384 paths per price, continuing the net reduced numerical RMSE by **45.59%** across 96 synthetic option prices. On 3,377 held-out TAIEX index put quotes, the reduction in pricing RMSE after a common smile correction was **0.0257%**. The market confidence interval includes zero.
+Both estimators use the same two-component GARCH model. Better-GARCH allocates paths to specific stress scenarios and weights each scenario by its probability. Standard Sobol samples the stress events directly.
+
+The primary experiment compares two stratified estimators. Completing the Sobol net reduced numerical RMSE by **45.59%** compared with pairing Gaussian shocks with their opposites. On 3,377 held-out TAIEX index puts, the corresponding reduction after a common smile correction was **0.0257%**. The market confidence interval includes zero.
 
 [Methods](docs/methods.md) · [Reproduction guide](docs/reproduction.md) · [Data sources](docs/data.md) · [Rapport complet en français](study/jcf070/reference/rapport_complet.md)
 
 ## Verify the results
 
-Clone the repository and recalculate the headline numbers from individual stored estimates. This first check uses only the Python standard library. It verifies the readable CSVs and prepares the local files expected by the original pricing engine.
+Clone the repository and recalculate the primary antithetic comparison and the TXO results from archived prices. This first check uses only the Python standard library. It verifies the readable CSVs and prepares the local files expected by the original pricing engine.
 
 ```sh
 git clone https://github.com/malikberrada/GARCH-Sobol-TXO-Pricing.git
@@ -50,7 +52,26 @@ Add `--timing` to repeat the equal-time comparison or `--refit` to re-estimate t
 
 ## Results
 
-Positive reductions favor the full net. Both columns report RMSE in TAIEX index points. The synthetic and market experiments use different targets.
+### Better-GARCH vs. standard Sobol
+
+Both methods use scrambled Sobol points. Only Better-GARCH stratifies the stress scenarios. Each method uses 16,384 paths per price and 24 paired scrambles. The table reports numerical RMSE in index points against the same [reference prices](study/jcf070/reference/targets.csv).
+
+| Sessions to expiry | Prices | Standard Sobol | Better-GARCH | RMSE reduction |
+|---|---:|---:|---:|---:|
+| 2 | 24 | 0.051723 | 0.012957 | 74.95% |
+| 3 | 24 | 0.145665 | 0.020239 | 86.11% |
+| 4 | 24 | 0.287277 | 0.062429 | 78.27% |
+| 5 | 24 | 0.613606 | 0.274344 | 55.29% |
+| **2–5 pooled** | 96 | 0.347467 | 0.141191 | **59.37%** |
+| 8 (extension) | 24 | 1.311149 | 1.754086 | −33.78% |
+
+To verify the pooled reduction, use `100 × (1 − rmse_stratified / rmse_sobol)` on the [benchmark row](study/jcf070/reference/fixed.csv) with `reference=primary`, `budget=16384` and `steps=core`.
+
+In the separate eight-session test, standard Sobol was more accurate. This comparison measures numerical integration error at fixed model parameters.
+
+### Full net vs. antithetic pairs
+
+The [primary experiment](study/jcf070/protocol.json) holds the stress allocation fixed. Within each scenario, the antithetic method reflects the Gaussian shocks from the first half of the net. The full-net method uses the remaining Sobol points. Both RMSE columns are in index points.
 
 | Comparison | Antithetic pairs | Full net | RMSE reduction | 95% interval |
 |---|---:|---:|---:|---:|
