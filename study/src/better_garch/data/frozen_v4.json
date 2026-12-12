@@ -1,0 +1,3937 @@
+{
+  "version": "0.4.0",
+  "parent_parameters_sha256": "d37dc9f3acb0b7acbb870602845ea932623cf807fd958972b189c560cc84739a",
+  "parent_smile_sha256": "fb78677ca0da762a41036799bc077fc6873c73158fef869dde88b7a78d20e230",
+  "chosen": {
+    "fast_persistence": 0.932,
+    "slow_persistence": 0.995,
+    "slow_weight": 0.35,
+    "risk_level_offset": 0.0
+  },
+  "train_before": "2025-01-01",
+  "validation_before": "2026-01-01",
+  "training_mask": [
+    0
+  ],
+  "validation_masks": [
+    1,
+    2
+  ],
+  "columns": [
+    "prior",
+    "local",
+    "common",
+    "smile"
+  ],
+  "buckets": [
+    "1",
+    "2-5"
+  ],
+  "training": [
+    {
+      "parameters": null,
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.344508756453764
+        ],
+        [
+          12.388792091011448
+        ]
+      ],
+      "pooled_rmse": [
+        11.550624587603448
+      ],
+      "loss": 1.0
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.84,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.18,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          10.154202602118259
+        ],
+        [
+          18.55484421285898
+        ]
+      ],
+      "pooled_rmse": [
+        17.194957382982068
+      ],
+      "loss": 1.4602867409172253
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.84,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          10.262603411264822
+        ],
+        [
+          18.97044114556813
+        ]
+      ],
+      "pooled_rmse": [
+        17.566000799108423
+      ],
+      "loss": 1.4877272446471017
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.84,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          10.380308087303105
+        ],
+        [
+          19.534268365078123
+        ]
+      ],
+      "pooled_rmse": [
+        18.06620872456273
+      ],
+      "loss": 1.523655738687049
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.84,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.35,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          9.125870221495363
+        ],
+        [
+          16.358762920226084
+        ]
+      ],
+      "pooled_rmse": [
+        15.180663927453484
+      ],
+      "loss": 1.2951293670586457
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.84,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          9.210518812240789
+        ],
+        [
+          16.619239286870975
+        ]
+      ],
+      "pooled_rmse": [
+        15.415053258154268
+      ],
+      "loss": 1.3130671151192388
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.84,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          9.30563330775847
+        ],
+        [
+          17.038690654627487
+        ]
+      ],
+      "pooled_rmse": [
+        15.787681243614164
+      ],
+      "loss": 1.3401296973993426
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.84,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.55,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          8.148440352867107
+        ],
+        [
+          14.141582706949405
+        ]
+      ],
+      "pooled_rmse": [
+        13.155074226952047
+      ],
+      "loss": 1.1310748983801617
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.84,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          8.204959834840958
+        ],
+        [
+          14.225839200420571
+        ]
+      ],
+      "pooled_rmse": [
+        13.234448690861326
+      ],
+      "loss": 1.138166620037848
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.84,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          8.273294327652405
+        ],
+        [
+          14.48251006708651
+        ]
+      ],
+      "pooled_rmse": [
+        13.463315327555671
+      ],
+      "loss": 1.1551751154343195
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.84,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.18,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          9.888022845078245
+        ],
+        [
+          18.0469028472118
+        ]
+      ],
+      "pooled_rmse": [
+        16.725647700321776
+      ],
+      "loss": 1.4208330393023836
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.84,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          9.988999737068834
+        ],
+        [
+          18.433940390077133
+        ]
+      ],
+      "pooled_rmse": [
+        17.07117907437349
+      ],
+      "loss": 1.4463889784884452
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.84,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          10.099458710567117
+        ],
+        [
+          18.972159436981944
+        ]
+      ],
+      "pooled_rmse": [
+        17.54841305013862
+      ],
+      "loss": 1.4806015903907883
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.84,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.35,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          8.683978336124273
+        ],
+        [
+          15.514826682215817
+        ]
+      ],
+      "pooled_rmse": [
+        14.401013023737558
+      ],
+      "loss": 1.2295936823637805
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.84,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          8.754329894727098
+        ],
+        [
+          15.715813544385204
+        ]
+      ],
+      "pooled_rmse": [
+        14.582459441033981
+      ],
+      "loss": 1.2436575064427928
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.84,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          8.835487200397358
+        ],
+        [
+          16.081629124134178
+        ]
+      ],
+      "pooled_rmse": [
+        14.907149942885196
+      ],
+      "loss": 1.2671801411817785
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.84,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.55,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.686169509241641
+        ],
+        [
+          13.44005735453752
+        ]
+      ],
+      "pooled_rmse": [
+        12.495263907182665
+      ],
+      "loss": 1.0723966482978318
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.84,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.725059242813493
+        ],
+        [
+          13.439711833086452
+        ]
+      ],
+      "pooled_rmse": [
+        12.499800749824006
+      ],
+      "loss": 1.0740987224220686
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.84,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.776179931066394
+        ],
+        [
+          13.615270394176893
+        ]
+      ],
+      "pooled_rmse": [
+        12.656897100809639
+      ],
+      "loss": 1.0859261119847
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.84,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.18,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          9.788472774944692
+        ],
+        [
+          17.601018277805945
+        ]
+      ],
+      "pooled_rmse": [
+        16.329778003089757
+      ],
+      "loss": 1.3921339736596958
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.84,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          9.886167415719413
+        ],
+        [
+          17.9674038763206
+        ]
+      ],
+      "pooled_rmse": [
+        16.6569485671564
+      ],
+      "loss": 1.4164194551520037
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.84,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          9.993388265307102
+        ],
+        [
+          18.48788073881969
+        ]
+      ],
+      "pooled_rmse": [
+        17.118205169934683
+      ],
+      "loss": 1.4495220995136422
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.84,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.35,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          8.484283640086348
+        ],
+        [
+          14.928732483007376
+        ]
+      ],
+      "pooled_rmse": [
+        13.872707693378581
+      ],
+      "loss": 1.1888238582881678
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.84,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          8.548145865185496
+        ],
+        [
+          15.089911295418583
+        ]
+      ],
+      "pooled_rmse": [
+        14.019070508949513
+      ],
+      "loss": 1.200431593642799
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.84,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          8.622943933299892
+        ],
+        [
+          15.420513317987858
+        ]
+      ],
+      "pooled_rmse": [
+        14.31246864372796
+      ],
+      "loss": 1.22175422619085
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.84,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.55,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.445526939912901
+        ],
+        [
+          13.069094586153431
+        ]
+      ],
+      "pooled_rmse": [
+        12.146851653391193
+      ],
+      "loss": 1.0415362282945435
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.84,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.474435474687462
+        ],
+        [
+          13.019662311525952
+        ]
+      ],
+      "pooled_rmse": [
+        12.107984305343745
+      ],
+      "loss": 1.0401221483897676
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.84,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.515738870144509
+        ],
+        [
+          13.147631789303814
+        ]
+      ],
+      "pooled_rmse": [
+        12.222998618904278
+      ],
+      "loss": 1.0489222370255278
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.88,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.18,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          9.341966515178608
+        ],
+        [
+          16.456250078387956
+        ]
+      ],
+      "pooled_rmse": [
+        15.29088642214826
+      ],
+      "loss": 1.3100033510657898
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.88,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          9.440121434635198
+        ],
+        [
+          16.748808199301482
+        ]
+      ],
+      "pooled_rmse": [
+        15.554389037782094
+      ],
+      "loss": 1.3302867300029455
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.88,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          9.548840838454977
+        ],
+        [
+          17.19975581368487
+        ]
+      ],
+      "pooled_rmse": [
+        15.955507474761216
+      ],
+      "loss": 1.3596674041540182
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.88,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.35,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          8.460775023977513
+        ],
+        [
+          14.635644624489075
+        ]
+      ],
+      "pooled_rmse": [
+        13.618128811425642
+      ],
+      "loss": 1.171814771436216
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.88,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          8.532243185257427
+        ],
+        [
+          14.79700692130387
+        ]
+      ],
+      "pooled_rmse": [
+        13.765543909447954
+      ],
+      "loss": 1.1837690722480068
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.88,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          8.615336471047307
+        ],
+        [
+          15.129165550039664
+        ]
+      ],
+      "pooled_rmse": [
+        14.061077933447745
+      ],
+      "loss": 1.2055435856437482
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.88,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.55,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.7435403703371195
+        ],
+        [
+          13.18598589582547
+        ]
+      ],
+      "pooled_rmse": [
+        12.284494629324236
+      ],
+      "loss": 1.0610923367760021
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.88,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.790302344631272
+        ],
+        [
+          13.21214061254565
+        ]
+      ],
+      "pooled_rmse": [
+        12.312858811846548
+      ],
+      "loss": 1.0645866217726123
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.88,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.849748364950579
+        ],
+        [
+          13.4187809425336
+        ]
+      ],
+      "pooled_rmse": [
+        12.497505224450393
+      ],
+      "loss": 1.0784758953056524
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.88,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.18,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          9.044670381975616
+        ],
+        [
+          15.860121204476282
+        ]
+      ],
+      "pooled_rmse": [
+        14.742047407573732
+      ],
+      "loss": 1.264367853923445
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.88,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          9.133973244684448
+        ],
+        [
+          16.118098555381543
+        ]
+      ],
+      "pooled_rmse": [
+        14.974708858079095
+      ],
+      "loss": 1.282375398796475
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.88,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          9.234087312567924
+        ],
+        [
+          16.538956609988972
+        ]
+      ],
+      "pooled_rmse": [
+        15.348813501415817
+      ],
+      "loss": 1.3097358588434118
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.88,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.35,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          8.065814434105539
+        ],
+        [
+          13.907061761598964
+        ]
+      ],
+      "pooled_rmse": [
+        12.9434890832094
+      ],
+      "loss": 1.1146408292039198
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.88,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          8.123469060250748
+        ],
+        [
+          14.006131161194423
+        ]
+      ],
+      "pooled_rmse": [
+        13.035718971855188
+      ],
+      "loss": 1.122589859039461
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.88,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          8.193130992814032
+        ],
+        [
+          14.281754764545838
+        ]
+      ],
+      "pooled_rmse": [
+        13.280972460051384
+      ],
+      "loss": 1.1406897293899094
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.88,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.55,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.358252788529318
+        ],
+        [
+          12.649915878843952
+        ]
+      ],
+      "pooled_rmse": [
+        11.776158151617304
+      ],
+      "loss": 1.014835442931381
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.88,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.389190596412536
+        ],
+        [
+          12.596749971737415
+        ]
+      ],
+      "pooled_rmse": [
+        11.734486856020197
+      ],
+      "loss": 1.0133077339179355
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.88,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.433215542299792
+        ],
+        [
+          12.72588707903073
+        ]
+      ],
+      "pooled_rmse": [
+        11.850765107183808
+      ],
+      "loss": 1.0222918711733013
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.88,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.18,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          8.930130011779891
+        ],
+        [
+          15.473565486558535
+        ]
+      ],
+      "pooled_rmse": [
+        14.395912435706622
+      ],
+      "loss": 1.2382379727951944
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.88,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          9.01619552050192
+        ],
+        [
+          15.707828350675177
+        ]
+      ],
+      "pooled_rmse": [
+        14.607731720494636
+      ],
+      "loss": 1.2548101849106064
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.88,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          9.113156698416578
+        ],
+        [
+          16.107967165876133
+        ]
+      ],
+      "pooled_rmse": [
+        14.96344401691376
+      ],
+      "loss": 1.2809022450426368
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.88,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.35,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.8778416788864645
+        ],
+        [
+          13.456628543987932
+        ]
+      ],
+      "pooled_rmse": [
+        12.533508378524893
+      ],
+      "loss": 1.0817811618080366
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.88,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.929195644955111
+        ],
+        [
+          13.515402586644964
+        ]
+      ],
+      "pooled_rmse": [
+        12.590399755966471
+      ],
+      "loss": 1.0872559010588618
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.88,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.992728410009022
+        ],
+        [
+          13.754448062627972
+        ]
+      ],
+      "pooled_rmse": [
+        12.803389035616908
+      ],
+      "loss": 1.103091601750665
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.88,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.55,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.157124012269874
+        ],
+        [
+          12.420675930011107
+        ]
+      ],
+      "pooled_rmse": [
+        11.554251541900584
+      ],
+      "loss": 0.9934452674429604
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.88,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.179031745054964
+        ],
+        [
+          12.323192256488403
+        ]
+      ],
+      "pooled_rmse": [
+        11.473366951892087
+      ],
+      "loss": 0.9891033292938765
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.88,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.214188621165456
+        ],
+        [
+          12.407625994662729
+        ]
+      ],
+      "pooled_rmse": [
+        11.55020985298069
+      ],
+      "loss": 0.9952593968107218
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.18,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          8.38671755288348
+        ],
+        [
+          14.381613892345499
+        ]
+      ],
+      "pooled_rmse": [
+        13.390912749907722
+      ],
+      "loss": 1.1546968769930537
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          8.460715151831824
+        ],
+        [
+          14.538827253860873
+        ]
+      ],
+      "pooled_rmse": [
+        13.535065994010521
+      ],
+      "loss": 1.166537053689348
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          8.54668690102283
+        ],
+        [
+          14.869132291313692
+        ]
+      ],
+      "pooled_rmse": [
+        13.829254926964364
+      ],
+      "loss": 1.188337948819499
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.35,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.8537236557569035
+        ],
+        [
+          13.346860057128065
+        ]
+      ],
+      "pooled_rmse": [
+        12.436368166947414
+      ],
+      "loss": 1.0747332148254973
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.907911598638608
+        ],
+        [
+          13.411167414696978
+        ]
+      ],
+      "pooled_rmse": [
+        12.49837162768439
+      ],
+      "loss": 1.0806348408402413
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.974801274717626
+        ],
+        [
+          13.656283819650211
+        ]
+      ],
+      "pooled_rmse": [
+        12.716945937221606
+      ],
+      "loss": 1.0969498602827175
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.55,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.419411115827959
+        ],
+        [
+          12.586067412629351
+        ]
+      ],
+      "pooled_rmse": [
+        11.729177478958126
+      ],
+      "loss": 1.0140629781261272
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.456054173688827
+        ],
+        [
+          12.563487164641497
+        ]
+      ],
+      "pooled_rmse": [
+        11.714523960064943
+      ],
+      "loss": 1.0148344697527596
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.506083029945846
+        ],
+        [
+          12.725939114388522
+        ]
+      ],
+      "pooled_rmse": [
+        11.860064405651954
+      ],
+      "loss": 1.0255191470778016
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.18,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          8.159112129984091
+        ],
+        [
+          13.952103782098078
+        ]
+      ],
+      "pooled_rmse": [
+        12.993880659672884
+      ],
+      "loss": 1.121223424309153
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          8.225253215394714
+        ],
+        [
+          14.074950303882554
+        ]
+      ],
+      "pooled_rmse": [
+        13.107569040208464
+      ],
+      "loss": 1.1308434764057342
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          8.303606952988765
+        ],
+        [
+          14.374571342763371
+        ]
+      ],
+      "pooled_rmse": [
+        13.374424538978436
+      ],
+      "loss": 1.1506354594337724
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.35,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.55694341394207
+        ],
+        [
+          12.860962145073685
+        ]
+      ],
+      "pooled_rmse": [
+        11.982235242229482
+      ],
+      "loss": 1.035126450527215
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.5994232850340895
+        ],
+        [
+          12.868666918651176
+        ]
+      ],
+      "pooled_rmse": [
+        11.994249699418361
+      ],
+      "loss": 1.0374260090753098
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.654937166581618
+        ],
+        [
+          13.060506612439841
+        ]
+      ],
+      "pooled_rmse": [
+        12.165700571672803
+      ],
+      "loss": 1.0503348738531817
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.55,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.123353240902006
+        ],
+        [
+          12.24833821253111
+        ]
+      ],
+      "pooled_rmse": [
+        11.4021535749646
+      ],
+      "loss": 0.9825611114622044
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.14686763041853
+        ],
+        [
+          12.158225308986008
+        ]
+      ],
+      "pooled_rmse": [
+        11.327874588222082
+      ],
+      "loss": 0.978691863490736
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.18410626304726
+        ],
+        [
+          12.252431339158429
+        ]
+      ],
+      "pooled_rmse": [
+        11.413342732967918
+      ],
+      "loss": 0.9854724909861448
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.18,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          8.052713725086049
+        ],
+        [
+          13.680381799426375
+        ]
+      ],
+      "pooled_rmse": [
+        12.747486060017943
+      ],
+      "loss": 1.1017105163616332
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          8.115511804384425
+        ],
+        [
+          13.780230163463557
+        ]
+      ],
+      "pooled_rmse": [
+        12.841038086655349
+      ],
+      "loss": 1.1099295895099701
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          8.190633913107282
+        ],
+        [
+          14.059181371773853
+        ]
+      ],
+      "pooled_rmse": [
+        13.089675008513325
+      ],
+      "loss": 1.1284523803949595
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.35,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.402883102968043
+        ],
+        [
+          12.584769878684888
+        ]
+      ],
+      "pooled_rmse": [
+        11.725960278776425
+      ],
+      "loss": 1.0132609054205404
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.439453465935518
+        ],
+        [
+          12.557033300748772
+        ]
+      ],
+      "pooled_rmse": [
+        11.706869027681577
+      ],
+      "loss": 1.013367951328133
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.489222421773441
+        ],
+        [
+          12.715082038384931
+        ]
+      ],
+      "pooled_rmse": [
+        11.84861285366189
+      ],
+      "loss": 1.024181507707028
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.55,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          6.969272779285218
+        ],
+        [
+          12.17290458929962
+        ]
+      ],
+      "pooled_rmse": [
+        11.318151810518215
+      ],
+      "loss": 0.9716329552700632
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          6.98506489902936
+        ],
+        [
+          12.046873970033483
+        ]
+      ],
+      "pooled_rmse": [
+        11.21195142473029
+      ],
+      "loss": 0.9654650240252249
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.014705854328276
+        ],
+        [
+          12.102591585482976
+        ]
+      ],
+      "pooled_rmse": [
+        11.263472787341863
+      ],
+      "loss": 0.9698124177132705
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.18,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.6877038307705226
+        ],
+        [
+          13.038195945473396
+        ]
+      ],
+      "pooled_rmse": [
+        12.150749171643815
+      ],
+      "loss": 1.0505692325454934
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.737406058721271
+        ],
+        [
+          13.082832853899708
+        ]
+      ],
+      "pooled_rmse": [
+        12.195334230806324
+      ],
+      "loss": 1.0552006231999445
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.800205634383998
+        ],
+        [
+          13.310973296364008
+        ]
+      ],
+      "pooled_rmse": [
+        12.39881271813698
+      ],
+      "loss": 1.0704097218995199
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.35,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.429033097701066
+        ],
+        [
+          12.596746863292418
+        ]
+      ],
+      "pooled_rmse": [
+        11.739554100126306
+      ],
+      "loss": 1.0150706250059085
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.467463819691768
+        ],
+        [
+          12.588959481455763
+        ]
+      ],
+      "pooled_rmse": [
+        11.737799458468608
+      ],
+      "loss": 1.0165513030003859
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.519378415415507
+        ],
+        [
+          12.767119120066107
+        ]
+      ],
+      "pooled_rmse": [
+        11.897040927572629
+      ],
+      "loss": 1.0283511593356058
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.55,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.201975638110651
+        ],
+        [
+          12.265979121760155
+        ]
+      ],
+      "pooled_rmse": [
+        11.427222930175384
+      ],
+      "loss": 0.9870013714697787
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.2301482439082285
+        ],
+        [
+          12.21045767154937
+        ]
+      ],
+      "pooled_rmse": [
+        11.38324891728009
+      ],
+      "loss": 0.9852229590664543
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.272180731408914
+        ],
+        [
+          12.341418811876151
+        ]
+      ],
+      "pooled_rmse": [
+        11.50080122078923
+      ],
+      "loss": 0.99421831049803
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.18,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.542551854258803
+        ],
+        [
+          12.80327237582948
+        ]
+      ],
+      "pooled_rmse": [
+        11.93096994998474
+      ],
+      "loss": 1.031346401720628
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.586352751484416
+        ],
+        [
+          12.819425522540206
+        ]
+      ],
+      "pooled_rmse": [
+        11.950400764147508
+      ],
+      "loss": 1.0341647239966405
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.643422309742064
+        ],
+        [
+          13.020670318412117
+        ]
+      ],
+      "pooled_rmse": [
+        12.130095593824297
+      ],
+      "loss": 1.047654863084897
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.35,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.224999329299769
+        ],
+        [
+          12.329329296769322
+        ]
+      ],
+      "pooled_rmse": [
+        11.484442271837304
+      ],
+      "loss": 0.9914718042284888
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.254456307505616
+        ],
+        [
+          12.27590254220283
+        ]
+      ],
+      "pooled_rmse": [
+        11.442412571401897
+      ],
+      "loss": 0.9898643551918092
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.2976420259084005
+        ],
+        [
+          12.408883076884893
+        ]
+      ],
+      "pooled_rmse": [
+        11.561850199785674
+      ],
+      "loss": 0.9990207641099492
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.55,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          6.982567290230408
+        ],
+        [
+          12.088615565204437
+        ]
+      ],
+      "pooled_rmse": [
+        11.247452817496637
+      ],
+      "loss": 0.9676287825390164
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.000469101774365
+        ],
+        [
+          11.979097335586811
+        ]
+      ],
+      "pooled_rmse": [
+        11.155766835606011
+      ],
+      "loss": 0.9624538798347753
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.032496190547606
+        ],
+        [
+          12.053315324706679
+        ]
+      ],
+      "pooled_rmse": [
+        11.223449734073805
+      ],
+      "loss": 0.9679148495880037
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.18,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.46237716665688
+        ],
+        [
+          12.652930523198076
+        ]
+      ],
+      "pooled_rmse": [
+        11.791941232350604
+      ],
+      "loss": 1.019607276546751
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.503101704561102
+        ],
+        [
+          12.650064721812964
+        ]
+      ],
+      "pooled_rmse": [
+        11.794695273129996
+      ],
+      "loss": 1.0214296145209112
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.557188668265556
+        ],
+        [
+          12.833248756109379
+        ]
+      ],
+      "pooled_rmse": [
+        11.95851888874164
+      ],
+      "loss": 1.0336273466815071
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.35,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.111881386020123
+        ],
+        [
+          12.20454547429688
+        ]
+      ],
+      "pooled_rmse": [
+        11.363150585586302
+      ],
+      "loss": 0.9796674377658032
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.136223211063807
+        ],
+        [
+          12.123219933077715
+        ]
+      ],
+      "pooled_rmse": [
+        11.296523924198508
+      ],
+      "loss": 0.9763135815039796
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.17441322580926
+        ],
+        [
+          12.227802425743494
+        ]
+      ],
+      "pooled_rmse": [
+        11.39100310720509
+      ],
+      "loss": 0.9837016671328069
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.55,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          6.870723121700576
+        ],
+        [
+          12.132737634025586
+        ]
+      ],
+      "pooled_rmse": [
+        11.271474439975899
+      ],
+      "loss": 0.9650835735509049
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          6.882278710171422
+        ],
+        [
+          11.995682303992764
+        ]
+      ],
+      "pooled_rmse": [
+        11.155171464819041
+      ],
+      "loss": 0.9581274942353777
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          6.908035961501193
+        ],
+        [
+          12.038220083280525
+        ]
+      ],
+      "pooled_rmse": [
+        11.194896882324814
+      ],
+      "loss": 0.9615849312979228
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.18,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.259924789042414
+        ],
+        [
+          12.339564180859167
+        ]
+      ],
+      "pooled_rmse": [
+        11.49765104507648
+      ],
+      "loss": 0.9935749268197642
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.291088888293641
+        ],
+        [
+          12.30533301612694
+        ]
+      ],
+      "pooled_rmse": [
+        11.472306769514429
+      ],
+      "loss": 0.9930888857063797
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.336094122523595
+        ],
+        [
+          12.458243484302372
+        ]
+      ],
+      "pooled_rmse": [
+        11.609040924950367
+      ],
+      "loss": 1.0034116866173477
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.35,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.157188654681698
+        ],
+        [
+          12.206951223643754
+        ]
+      ],
+      "pooled_rmse": [
+        11.37094543790976
+      ],
+      "loss": 0.9818033948610252
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.183531106878232
+        ],
+        [
+          12.150283851954503
+        ]
+      ],
+      "pooled_rmse": [
+        11.325745959511135
+      ],
+      "loss": 0.9798815615703504
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.2238803565168235
+        ],
+        [
+          12.28052303061309
+        ]
+      ],
+      "pooled_rmse": [
+        11.44247174702394
+      ],
+      "loss": 0.9887630925818576
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.55,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.057665722112674
+        ],
+        [
+          12.100833714695543
+        ]
+      ],
+      "pooled_rmse": [
+        11.267373838084287
+      ],
+      "loss": 0.9716176468442985
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.07935335248166
+        ],
+        [
+          12.023187618418534
+        ]
+      ],
+      "pooled_rmse": [
+        11.203569329265921
+      ],
+      "loss": 0.9683468140515781
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.115221217105587
+        ],
+        [
+          12.13158634901234
+        ]
+      ],
+      "pooled_rmse": [
+        11.301023787973042
+      ],
+      "loss": 0.9758400694980652
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.18,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.1725182946045045
+        ],
+        [
+          12.238264588092196
+        ]
+      ],
+      "pooled_rmse": [
+        11.399729899646765
+      ],
+      "loss": 0.9841878431086313
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.199707424009794
+        ],
+        [
+          12.183431552065896
+        ]
+      ],
+      "pooled_rmse": [
+        11.356206859965495
+      ],
+      "loss": 0.9824034192015421
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.240847048743877
+        ],
+        [
+          12.315525688740163
+        ]
+      ],
+      "pooled_rmse": [
+        11.474624752434886
+      ],
+      "loss": 0.9914209917893896
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.35,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.022349722522732
+        ],
+        [
+          12.092739406844236
+        ]
+      ],
+      "pooled_rmse": [
+        11.25598166018618
+      ],
+      "loss": 0.9696138712927496
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.042367976361713
+        ],
+        [
+          12.00268041615752
+        ]
+      ],
+      "pooled_rmse": [
+        11.181292272602755
+      ],
+      "loss": 0.9655928541329424
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.076563444230499
+        ],
+        [
+          12.09794091624654
+        ]
+      ],
+      "pooled_rmse": [
+        11.267282932724733
+      ],
+      "loss": 0.9722962718233621
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.55,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          6.8981360609907085
+        ],
+        [
+          12.041680905143258
+        ]
+      ],
+      "pooled_rmse": [
+        11.19663797148865
+      ],
+      "loss": 0.9613354152504938
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          6.912267487843754
+        ],
+        [
+          11.923659104333874
+        ]
+      ],
+      "pooled_rmse": [
+        11.097106020617444
+      ],
+      "loss": 0.9555303554207593
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          6.940784846173141
+        ],
+        [
+          11.98767346438356
+        ]
+      ],
+      "pooled_rmse": [
+        11.155604616870917
+      ],
+      "loss": 0.9602800749981036
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.18,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.1190127264018095
+        ],
+        [
+          12.18113669405895
+        ]
+      ],
+      "pooled_rmse": [
+        11.343979839795946
+      ],
+      "loss": 0.9787075838201378
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.143713543070091
+        ],
+        [
+          12.1123757724402
+        ]
+      ],
+      "pooled_rmse": [
+        11.28818750580299
+      ],
+      "loss": 0.9760541931204156
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          7.182423929458455
+        ],
+        [
+          12.230195396758791
+        ]
+      ],
+      "pooled_rmse": [
+        11.394071461355875
+      ],
+      "loss": 0.9841865271357566
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.35,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          6.94595029716014
+        ],
+        [
+          12.078183117350507
+        ]
+      ],
+      "pooled_rmse": [
+        11.233925782591708
+      ],
+      "loss": 0.965440044125677
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          6.961889900886702
+        ],
+        [
+          11.967813039995935
+        ]
+      ],
+      "pooled_rmse": [
+        11.1412207278512
+      ],
+      "loss": 0.9601318995649404
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          6.992075219237317
+        ],
+        [
+          12.040728551126056
+        ]
+      ],
+      "pooled_rmse": [
+        11.207560720812761
+      ],
+      "loss": 0.9654404044384371
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.55,
+        "risk_level_offset": -0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          6.820612514498216
+        ],
+        [
+          12.1727113858328
+        ]
+      ],
+      "pooled_rmse": [
+        11.299715326160692
+      ],
+      "loss": 0.9650441008413111
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          6.829746946889293
+        ],
+        [
+          12.03463058938684
+        ]
+      ],
+      "pooled_rmse": [
+        11.18212517719384
+      ],
+      "loss": 0.9579250112989645
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.12
+      },
+      "counts": [
+        383,
+        1517
+      ],
+      "rmse": [
+        [
+          6.853300779093151
+        ],
+        [
+          12.073497302107633
+        ]
+      ],
+      "pooled_rmse": [
+        11.218422948966056
+      ],
+      "loss": 0.9610849283458274
+    }
+  ],
+  "validation": [
+    {
+      "parameters": null,
+      "counts": [
+        785,
+        2350
+      ],
+      "rmse": [
+        [
+          16.514070241551412,
+          2.0721043925080345,
+          0.6848479554424302,
+          0.6550507074723048
+        ],
+        [
+          20.998272598074408,
+          5.986251119317871,
+          2.8721277883708334,
+          2.8632558925934335
+        ]
+      ],
+      "pooled_rmse": [
+        19.970156421878553,
+        5.285568049994366,
+        2.510177402357678,
+        2.500570103561264
+      ],
+      "selection_loss": 0.9999999999999999
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        785,
+        2350
+      ],
+      "rmse": [
+        [
+          16.130125483760736,
+          2.072574450551115,
+          0.68484680039825,
+          0.6550490409051798
+        ],
+        [
+          21.658892732398296,
+          5.964814437237695,
+          2.8546247403552747,
+          2.8419353516344485
+        ]
+      ],
+      "pooled_rmse": [
+        20.415500452456083,
+        5.267416463769962,
+        2.4951660151494246,
+        2.4822712328261445
+      ],
+      "selection_loss": 1.0125604045695198
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        785,
+        2350
+      ],
+      "rmse": [
+        [
+          16.003295380566755,
+          2.07179256526131,
+          0.6848522977682601,
+          0.6550495030383677
+        ],
+        [
+          22.092281017919046,
+          6.161559074272684,
+          2.8346796364122033,
+          2.8256319444581113
+        ]
+      ],
+      "pooled_rmse": [
+        20.736092611423086,
+        5.434451466952704,
+        2.478062801453907,
+        2.468280165274877
+      ],
+      "selection_loss": 1.0269415206345325
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        785,
+        2350
+      ],
+      "rmse": [
+        [
+          16.001414783056894,
+          2.072333997675593,
+          0.684854507753432,
+          0.6550513931134497
+        ],
+        [
+          21.679838563763866,
+          5.987816550240734,
+          2.8651403822560115,
+          2.853533583636885
+        ]
+      ],
+      "pooled_rmse": [
+        20.40680165621508,
+        5.286919598839823,
+        2.5041849683760717,
+        2.4922254981930054
+      ],
+      "selection_loss": 1.013881410110035
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        785,
+        2350
+      ],
+      "rmse": [
+        [
+          16.322686879284795,
+          2.072318902211155,
+          0.6848458793588231,
+          0.6550488504801891
+        ],
+        [
+          21.119467052713578,
+          5.849810658631546,
+          2.8776093927896227,
+          2.8684783602573485
+        ]
+      ],
+      "pooled_rmse": [
+        20.026478263217186,
+        5.169807330613334,
+        2.5148788541256075,
+        2.505052623381951
+      ],
+      "selection_loss": 0.9986101911019353
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        785,
+        2350
+      ],
+      "rmse": [
+        [
+          16.15240763950063,
+          2.072587269802602,
+          0.6848494845440635,
+          0.6550507628430918
+        ],
+        [
+          21.466576728729294,
+          5.944540391887845,
+          2.869883568002803,
+          2.8587266796260216
+        ]
+      ],
+      "pooled_rmse": [
+        20.267111167890626,
+        5.2502092987593105,
+        2.50825267860077,
+        2.496682626227031
+      ],
+      "selection_loss": 1.0084285916348739
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        785,
+        2350
+      ],
+      "rmse": [
+        [
+          16.311396459890585,
+          2.072328531576427,
+          0.6848480147054166,
+          0.6550500905124625
+        ],
+        [
+          21.26790311227734,
+          5.956802523568485,
+          2.8766873027985977,
+          2.8671269109036266
+        ]
+      ],
+      "pooled_rmse": [
+        20.141596847033814,
+        5.260591490364943,
+        2.514088107916581,
+        2.503892691058465
+      ],
+      "selection_loss": 1.0050856568973268
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.95,
+        "slow_persistence": 0.974,
+        "slow_weight": 0.18,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        785,
+        2350
+      ],
+      "rmse": [
+        [
+          16.462981933774333,
+          2.072088513505977,
+          0.6848452191167018,
+          0.6550503791242247
+        ],
+        [
+          21.005288093010783,
+          5.888747904322096,
+          2.8732607405065704,
+          2.863721887759553
+        ]
+      ],
+      "pooled_rmse": [
+        19.965124083024666,
+        5.2028152820588796,
+        2.5111489392486437,
+        2.500970057595588
+      ],
+      "selection_loss": 0.9972709688031102
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.932,
+        "slow_persistence": 0.995,
+        "slow_weight": 0.35,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        785,
+        2350
+      ],
+      "rmse": [
+        [
+          16.221447558670643,
+          2.0723481052505726,
+          0.6848458140125292,
+          0.655050979070881
+        ],
+        [
+          21.095611254232278,
+          5.794168838135806,
+          2.875724123551465,
+          2.8678256230325605
+        ]
+      ],
+      "pooled_rmse": [
+        19.986993950103784,
+        5.122624064931062,
+        2.51326182804114,
+        2.5044924860690996
+      ],
+      "selection_loss": 0.9959929844104592
+    },
+    {
+      "parameters": {
+        "fast_persistence": 0.91,
+        "slow_persistence": 0.987,
+        "slow_weight": 0.55,
+        "risk_level_offset": 0.0
+      },
+      "counts": [
+        785,
+        2350
+      ],
+      "rmse": [
+        [
+          16.14894171843108,
+          2.072214641354312,
+          0.6848464361079817,
+          0.6550504576905654
+        ],
+        [
+          20.96485602091523,
+          5.923739843879693,
+          2.876808005530459,
+          2.868388648000371
+        ]
+      ],
+      "pooled_rmse": [
+        19.868812343602247,
+        5.2325194055333135,
+        2.514191528704318,
+        2.504975724013793
+      ],
+      "selection_loss": 0.9974874383521
+    }
+  ],
+  "anchor": {
+    "chosen": [
+      1.0,
+      0.5,
+      true
+    ],
+    "daily_relative_displacement_q90": [
+      0.4253228755231469,
+      0.24823056790516448,
+      0.15864437688833616,
+      0.1393835260044025,
+      0.18035768415429,
+      0.18807456720791246,
+      0.20582935756483564,
+      0.22979111191427076,
+      0.24943132154178943,
+      0.07137689674386531,
+      0.07231078644213189,
+      0.0825577739849369,
+      0.10092216842844166,
+      0.12413269948430705,
+      0.030234354967093795,
+      0.03556878063656238,
+      0.04362089687471323,
+      0.05940447306465086,
+      0.08758360484623642
+    ],
+    "risk": [
+      1.0058981106766078,
+      1.0034426249171002,
+      1.0033554872621049,
+      1.0036537927394864,
+      1.0012460733361745,
+      1.0013083467962838,
+      1.001420729461079,
+      1.0016174992085007,
+      1.0019895238378143,
+      1.0005732721605556,
+      1.0005779411946525,
+      1.0006042139962514,
+      1.0006753977760166,
+      1.0005187466238246,
+      1.0007287016569026,
+      1.0003953895532176,
+      1.0002490236220964,
+      1.0001550322848347,
+      1.000076153543356
+    ],
+    "rules": [
+      [
+        0.0,
+        1.0,
+        false
+      ],
+      [
+        0.5,
+        1.0,
+        false
+      ],
+      [
+        0.85,
+        1.0,
+        false
+      ],
+      [
+        1.0,
+        1.0,
+        false
+      ],
+      [
+        0.5,
+        0.25,
+        true
+      ],
+      [
+        0.5,
+        0.35,
+        true
+      ],
+      [
+        0.5,
+        0.5,
+        true
+      ],
+      [
+        0.5,
+        0.7,
+        true
+      ],
+      [
+        0.5,
+        1.0,
+        true
+      ],
+      [
+        0.85,
+        0.25,
+        true
+      ],
+      [
+        0.85,
+        0.35,
+        true
+      ],
+      [
+        0.85,
+        0.5,
+        true
+      ],
+      [
+        0.85,
+        0.7,
+        true
+      ],
+      [
+        0.85,
+        1.0,
+        true
+      ],
+      [
+        1.0,
+        0.25,
+        true
+      ],
+      [
+        1.0,
+        0.35,
+        true
+      ],
+      [
+        1.0,
+        0.5,
+        true
+      ],
+      [
+        1.0,
+        0.7,
+        true
+      ],
+      [
+        1.0,
+        1.0,
+        true
+      ]
+    ],
+    "budget": 0.05,
+    "mask": [
+      1,
+      2
+    ],
+    "validation_quotes": 3135
+  },
+  "marks": {
+    "strengths": [
+      0.0,
+      0.5,
+      1.0
+    ],
+    "models": [
+      "HN",
+      "HT",
+      "OneSpeed",
+      "TwoSpeed"
+    ],
+    "counts": [
+      391,
+      1181
+    ],
+    "validation_rmse": [
+      [
+        [
+          [
+            5.846833266245473,
+            5.846848709895065,
+            5.846864428334
+          ],
+          [
+            0.8365174503837149,
+            0.836515026076038,
+            0.8365129323068765
+          ],
+          [
+            0.8245704805257412,
+            0.8245690059903202,
+            0.8245678807383875
+          ]
+        ],
+        [
+          [
+            5.848311679570311,
+            5.848321662366947,
+            5.848331763421396
+          ],
+          [
+            0.8365087133290782,
+            0.8365088119233646,
+            0.836508924296514
+          ],
+          [
+            0.8245529511123633,
+            0.8245530763464336,
+            0.8245532120334751
+          ]
+        ],
+        [
+          [
+            2.1618748637599685,
+            1.90190061322328,
+            1.7640789269651742
+          ],
+          [
+            0.787062577236091,
+            0.7835582755183796,
+            0.7798793494375371
+          ],
+          [
+            0.768100011812694,
+            0.7650499230489042,
+            0.7619938998065906
+          ]
+        ],
+        [
+          [
+            2.1631065147415227,
+            1.9031448356177854,
+            1.7651580491974685
+          ],
+          [
+            0.7870636786797971,
+            0.7835648800225196,
+            0.7798788881426172
+          ],
+          [
+            0.7681035538158929,
+            0.7650564572231382,
+            0.7619936016586999
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            6.590167022469639,
+            6.398250766208511,
+            6.317800771289765
+          ],
+          [
+            2.3952024134778602,
+            2.3949638824883324,
+            2.3954297033996372
+          ],
+          [
+            2.396072498576401,
+            2.3959502405414463,
+            2.3966243936904226
+          ]
+        ],
+        [
+          [
+            7.72154947742853,
+            7.639025588024461,
+            7.615396974116548
+          ],
+          [
+            2.402682973952113,
+            2.4030449546299013,
+            2.40359117476289
+          ],
+          [
+            2.404279309521286,
+            2.4045652023424076,
+            2.4050478341096873
+          ]
+        ],
+        [
+          [
+            5.676029083304181,
+            4.147047959968998,
+            3.5502516444653036
+          ],
+          [
+            2.4077028528782276,
+            2.400874943735837,
+            2.405209637249459
+          ],
+          [
+            2.3964951444676177,
+            2.390156213664321,
+            2.3929148549597343
+          ]
+        ],
+        [
+          [
+            5.453002022037838,
+            3.96411589578471,
+            3.501505406376136
+          ],
+          [
+            2.4143922142083896,
+            2.412873988727666,
+            2.4131290088013384
+          ],
+          [
+            2.403595632764944,
+            2.402720132351378,
+            2.400293192356943
+          ]
+        ]
+      ]
+    ],
+    "1": {
+      "local": 1.0,
+      "smile": 1.0
+    },
+    "2-5": {
+      "local": 1.0,
+      "smile": 0.5
+    }
+  }
+}

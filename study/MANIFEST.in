@@ -1,0 +1,7 @@
+include README.md PROTOCOL.md DATA_NOTICE.md native_build.py build_wheels.py
+include requirements-build.txt requirements-reproduction.txt
+recursive-include native *.cpp *.cu *.hpp
+recursive-include src/better_garch/data *.gz *.json *.md
+recursive-include src/better_garch/licenses *.txt
+prune src/better_garch/bin
+global-exclude *.dll *.lib *.exe *.so *.obj *.o *.ptx *.cubin *.whl *.pyc

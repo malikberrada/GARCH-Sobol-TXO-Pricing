@@ -1,0 +1,32 @@
+{
+  "at_16384": {
+    "reference": "primary",
+    "budget": 16384,
+    "steps": "core",
+    "prices": 96,
+    "replicates": 24,
+    "rmse_stratified_anti": 0.25949294290646907,
+    "rmse_stratified": 0.14119071862200477,
+    "rmse_sobol": 0.3474670039878857,
+    "rmse_sobol_anti": 0.5617807190500393,
+    "gain_pct": 45.58976554792275,
+    "lo_pct": 34.890618476559304,
+    "hi_pct": 55.29080954914575,
+    "gain_vs_sobol_pct": 59.365719046253005
+  },
+  "equal_time": {
+    "reference": "primary",
+    "budget": 250,
+    "steps": "core",
+    "prices": 96,
+    "replicates": 16,
+    "rmse_stratified_anti": 0.18848359692609684,
+    "rmse_stratified": 0.1674290988999997,
+    "rmse_sobol": 0.2629481110352125,
+    "rmse_sobol_anti": 0.2878204087432495,
+    "gain_pct": 11.17046701647595,
+    "lo_pct": -19.481429504862575,
+    "hi_pct": 34.33706831916115,
+    "gain_vs_sobol_pct": 36.32618304773501
+  }
+}

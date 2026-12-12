@@ -1,0 +1,122 @@
+{
+  "results/predictions.csv": {
+    "rows": 2256,
+    "sha256": "8ff2343a17c462c2a9fee4bf4868d97a249bb17fa60ac1ea0779f004fa1fd180"
+  },
+  "results_v2/predictions.csv": {
+    "rows": 3206,
+    "sha256": "201050f8885a9a5a0a5b22b72c2f0bc1d2973fd6b2bdf9d531be0a45a2a6f1e1"
+  },
+  "results_v3/high/new_regular.csv": {
+    "rows": 171,
+    "sha256": "c937b4e0b25457bb597251fa72549dd82c6a38eae5b594c0007711fd76b8e5dc"
+  },
+  "results_v4/high/december_replay.csv": {
+    "rows": 171,
+    "sha256": "536f1768ca8fc6f721effb24954207a706aef4e549ccaaf85f0dec862bfee3e0"
+  },
+  "results_v4/high/deep_regular.csv": {
+    "rows": 892,
+    "sha256": "98be7d7284c7acc2da71780aa0f8e84c3449df46319c962b9a3ab8d9216926a5"
+  },
+  "results_v4/high/regular_6_10.csv": {
+    "rows": 1378,
+    "sha256": "cfe8042363d7c8828254f6aeaa503c85eaa850fb1284e07d26c79c5ad94f4454"
+  },
+  "results_v5/high/predictions.csv": {
+    "rows": 9921,
+    "sha256": "4d363d496d4b26da941e2c1d87102cb5fbd2117dedfad811898912da2693deaa"
+  },
+  "results_v5/shared/common_average_price.csv": {
+    "rows": 3377,
+    "sha256": "5741e32c34885b7cbdb0b37407bf88e339ccb346e87558bf263addf6b38f9c29"
+  },
+  "results_v6/ablation/reserve/paired.csv": {
+    "rows": 3377,
+    "sha256": "0e4561764c3b1c2113284fea79f697dce6c5fe2ced1e342b76a14da37422ec41"
+  },
+  "results_v6/ablation/rotation/paired.csv": {
+    "rows": 7939,
+    "sha256": "5aeb1af4b9abc8f485c8c13dff31b0c6ad36420a35502ef380c0570bc23be768"
+  },
+  "results_v6/main/predictions.csv": {
+    "rows": 3377,
+    "sha256": "f9758d91299c5751d3a8e0c7143095a385d1a8e0945d5bff5fc50d446bddec3e"
+  },
+  "results_v6/pilot/predictions.csv": {
+    "rows": 9,
+    "sha256": "bfd696d164585bb3acac00a300b304349488de4763767e335db70487a255ae0f"
+  },
+  "results_v7/main/prices.csv": {
+    "rows": 3377,
+    "sha256": "b7f1e6abf8389d4e28749f5e7d34b520904d48ee4aa75d4e3c149803234bdc40"
+  },
+  "results_v7/main/v06/paired.csv": {
+    "rows": 3377,
+    "sha256": "0e4561764c3b1c2113284fea79f697dce6c5fe2ced1e342b76a14da37422ec41"
+  },
+  "results_v7/main/v07/paired.csv": {
+    "rows": 3377,
+    "sha256": "7033aa6477086214981bee3572207e5d49f9cbf3dd8a5c59d8f9017660559715"
+  },
+  "results_v7/numerics/prices.csv": {
+    "rows": 2304,
+    "sha256": "074e8c76a5acfce0dc8584cd30a0941161cf0d055c7692121a6e2a308e13781e"
+  },
+  "results_v7/pilot/prices.csv": {
+    "rows": 9,
+    "sha256": "7732d641024afc5dbddc94422e5734bbc87959fe83dca95432798a9b3ecda426"
+  },
+  "results_v7/pilot/v06/paired.csv": {
+    "rows": 9,
+    "sha256": "049e6b9f4ebad3cbbdb10d20c965f2e5d8a4d6073d4cc97e86a1048fd891c9ea"
+  },
+  "results_v7/pilot/v07/paired.csv": {
+    "rows": 9,
+    "sha256": "8e5aee39bf9f52ed7b5a6f04e786f193abf5a9a7c7ae6861687c1049667809c4"
+  },
+  "results_v7/stability/seeds.csv": {
+    "rows": 3377,
+    "sha256": "1b753ba72a7e60d50c61fef76b456896ef91998f299b65b9bd890a80e7894418"
+  },
+  "src/better_garch/data/books.csv": {
+    "rows": 134946,
+    "sha256": "c07504dea869b7f25b53ed612eec7958bc0c901a74b62a2934578bb3f8455925"
+  },
+  "src/better_garch/data/component_extra.csv": {
+    "rows": 49405,
+    "sha256": "2108d64e4f6e4a23ca803448544467668a98fcb18c40f5b3a677285b543039e6"
+  },
+  "src/better_garch/data/december_books.csv": {
+    "rows": 2425,
+    "sha256": "30bdbfb184a109c175bc8394378ac2d8802761c1a6725cc9d24b7c0d0b3e146b"
+  },
+  "src/better_garch/data/december_spot.csv": {
+    "rows": 8,
+    "sha256": "f7db83e828677c5b6bcd4311fcc2f146179c60867e5a5d9afefe3cceef6f4253"
+  },
+  "src/better_garch/data/night.csv": {
+    "rows": 36080,
+    "sha256": "0a8c328b62a21e27813a1a279f53132d86a1c0e8ea92075fccfab21920396a2d"
+  },
+  "src/better_garch/data/pilot_night.csv": {
+    "rows": 233,
+    "sha256": "3447a42510f7dcb6f1e40a55879032688c9b6e95771af45d4c3aec0c8f72aee6"
+  },
+  "src/better_garch/data/quotes.csv": {
+    "rows": 23103,
+    "sha256": "89cb0bc496758dc8aa9ad901f798062ea4dc7f488ac4554d349cd561b73e6574"
+  },
+  "src/better_garch/data/regular11.csv": {
+    "rows": 243,
+    "sha256": "af54b097eef0e4a0b1aaeb7158f1f1629491d6d3b8e878ecd6517c7a51a8ca7b"
+  },
+  "src/better_garch/data/spot.csv": {
+    "rows": 1459,
+    "sha256": "4883af21d97e14fd45ef30b8bffeba453206a73728758e95a47e3defb904c2d2"
+  },
+  "src/better_garch/data/spot_v2.csv": {
+    "rows": 1678,
+    "sha256": "291492c1297d3ff14a5eabda4a860d8322e2bf05422c01d12d9e661769c33d30"
+  }
+}

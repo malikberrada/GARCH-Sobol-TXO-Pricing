@@ -1,0 +1,17 @@
+{
+  "version": "0.6.0",
+  "pilot": true,
+  "n": 9,
+  "sha256": "5e387716b77ba39ab00316fe7666d6c999643895d1b5ce36a0439bc8a43c3375",
+  "engine": "C++ CPU x86_64",
+  "elapsed": 8.753294290999975,
+  "workers": 4,
+  "precision": {
+    "eval_paths": 8192,
+    "state_paths": 512,
+    "fit_paths": 512,
+    "surface_paths": 2048,
+    "seed": 7841
+  },
+  "fit_sha256": "65cc25fa5ef5d09ff65ddede9520690f0e6ed73741f373c64c1ba8eff4ff86cf"
+}

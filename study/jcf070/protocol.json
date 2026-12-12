@@ -1,0 +1,160 @@
+{
+  "id": "BG070-JCF-1",
+  "scope": "Numerical confirmation on fresh synthetic inputs. Same 0.7.0, no market data or model selection.",
+  "release_sha256": "30e4456143d6974a80e0dd36ed9751c9ffc90bfe271e1fcbcbbdd3a23731fa03",
+  "forward": 40000.0,
+  "strikes_over_forward": [
+    0.905,
+    0.9425,
+    0.9625,
+    0.9825,
+    0.995,
+    1.015
+  ],
+  "case_fields": [
+    "name",
+    "fast_variance_multiple",
+    "slow_variance_multiple",
+    "risk_state",
+    "stress_probability",
+    "stress_scale"
+  ],
+  "cases": [
+    [
+      "low",
+      0.68,
+      0.84,
+      -0.18,
+      0.016,
+      1.22
+    ],
+    [
+      "inverted",
+      0.81,
+      1.73,
+      0.11,
+      0.058,
+      1.68
+    ],
+    [
+      "spike",
+      4.35,
+      1.18,
+      0.47,
+      0.127,
+      2.62
+    ],
+    [
+      "persistent",
+      1.87,
+      2.41,
+      -0.055,
+      0.074,
+      1.98
+    ]
+  ],
+  "primary_steps": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "extension_steps": [
+    8
+  ],
+  "paths": [
+    4096,
+    16384
+  ],
+  "methods": [
+    "stratified_anti",
+    "stratified",
+    "sobol",
+    "sobol_anti"
+  ],
+  "test_seeds": [
+    1764327065,
+    1554944530,
+    2091634955,
+    1978344071,
+    2079137135,
+    1417759217,
+    1492038008,
+    1839795135,
+    1169876805,
+    1132271028,
+    1154446930,
+    1903386217,
+    1869101511,
+    1603964961,
+    1180118628,
+    1584874963,
+    1756623807,
+    1136654628,
+    1867989919,
+    1282128583,
+    1955808008,
+    1420366367,
+    1765677717,
+    1387922769
+  ],
+  "ref_paths": 131072,
+  "ref_seeds": {
+    "stratified_anti": [
+      1319109742,
+      1193603128,
+      1181121236,
+      1946869874,
+      1441096864,
+      1523294773,
+      1918806111,
+      1379272299
+    ],
+    "stratified": [
+      2088718076,
+      1595581317,
+      2099849183,
+      1831686747,
+      1145720539,
+      1589966213,
+      1214784679,
+      1280740745
+    ],
+    "sobol": [
+      1202884018,
+      1755604108,
+      1683805278,
+      1350080072,
+      1935125459,
+      1241131081,
+      1586533526,
+      1266357828
+    ]
+  },
+  "target": "T=2 Gauss-Hermite 128, checked with 96. T>2 equal mixture of two stratified reference means on independent scrambles. Secondary reference: ordinary Sobol.",
+  "primary": "100*(1-RMSE(stratified)/RMSE(stratified_anti)), all core prices equally weighted, N=16384. Positive lower endpoint of the paired two-sided 95% percentile interval supports reduction on these scenarios, conditional on the fixed numerical reference. Report all signs and both references.",
+  "bootstrap": {
+    "repeats": 10000,
+    "seed": 1247892883,
+    "unit": "whole paired scramble panel or whole timing round",
+    "level": 0.95
+  },
+  "timing": {
+    "unit": "one complete vector of 4 states x 6 strikes per scramble at one maturity, including new Sobol grid, transfers, pricing and accumulation. Keep only complete batches by the deadline. No price-dependent stopping.",
+    "paths": 4096,
+    "milliseconds": 250,
+    "rounds": 16,
+    "seed_base": 2577763851,
+    "stride": 8192,
+    "warm_seeds": [
+      1212849959,
+      1571302493,
+      2046377157,
+      1886322954,
+      1295563023
+    ],
+    "order": "cyclic rotation across methods, balanced in four rounds within each maturity",
+    "endpoint": "conditional comparison of mean prices over completed batches, primary steps 2 through 5; 8 separately"
+  },
+  "exclusions": "No removal of scenarios, strikes, seeds or results. All nonprimary comparisons are descriptive. No claim of prospective market validation."
+}

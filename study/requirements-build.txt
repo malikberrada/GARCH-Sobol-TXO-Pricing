@@ -1,0 +1,5 @@
+setuptools==84.2.1
+wheel==0.48.0
+ziglang==0.13.0
+nvidia-cuda-nvrtc-cu12==12.6.85
+nvidia-cuda-nvcc-cu12==12.6.85

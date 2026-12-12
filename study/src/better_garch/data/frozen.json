@@ -1,0 +1,3950 @@
+{
+  "version": 1,
+  "physical": {
+    "omega": 9.254393867749946e-07,
+    "beta": 0.8610760529014042,
+    "alpha": 5.378280945207748e-06,
+    "gamma": 130.67089054145006,
+    "equity_premium": 1.0644579547927429
+  },
+  "fit_returns_through": "2023-12-31",
+  "selected_through": "2024-12-31",
+  "sample": "2025-01-01 to 2025-12-31",
+  "initial_log_vrr_target": -0.18062678580039027,
+  "shapes_by_one_step_train_price_mse": [
+    [
+      1.4137918644020657,
+      0.09,
+      2.0,
+      1.6
+    ],
+    [
+      1.4495162161085569,
+      0.04,
+      3.0,
+      1.0
+    ],
+    [
+      1.561729463586458,
+      0.09,
+      1.0,
+      2.4
+    ],
+    [
+      1.6228864930268758,
+      0.3,
+      1.0,
+      1.6
+    ],
+    [
+      1.6393610181237528,
+      0.04,
+      2.0,
+      2.4
+    ],
+    [
+      1.7318225670551282,
+      0.3,
+      2.0,
+      1.6
+    ],
+    [
+      1.7447883448247334,
+      0.04,
+      3.0,
+      1.6
+    ],
+    [
+      1.754337315630595,
+      0.18,
+      1.0,
+      1.6
+    ],
+    [
+      1.9088664208417916,
+      0.04,
+      1.0,
+      3.3
+    ],
+    [
+      1.926508721088115,
+      0.18,
+      2.0,
+      1.6
+    ],
+    [
+      2.064575116361246,
+      0.04,
+      2.0,
+      1.6
+    ],
+    [
+      2.2702805267864914,
+      0.09,
+      3.0,
+      1.0
+    ],
+    [
+      2.4061145568990385,
+      0.04,
+      1.0,
+      2.4
+    ],
+    [
+      2.4129248697409107,
+      0.3,
+      3.0,
+      1.6
+    ],
+    [
+      2.4661295034319948,
+      0.18,
+      3.0,
+      1.0
+    ],
+    [
+      2.471763376370075,
+      0.09,
+      2.0,
+      1.0
+    ],
+    [
+      2.6604985651088295,
+      0.09,
+      1.0,
+      1.6
+    ],
+    [
+      2.672009419021813,
+      0.18,
+      1.0,
+      2.4
+    ],
+    [
+      2.7598386796162684,
+      0.18,
+      2.0,
+      1.0
+    ],
+    [
+      3.0321486275757965,
+      0.3,
+      1.0,
+      2.4
+    ],
+    [
+      3.180312180817844,
+      0.04,
+      2.0,
+      3.3
+    ],
+    [
+      3.354984100836053,
+      0.3,
+      4.0,
+      1.6
+    ],
+    [
+      3.4837155301374843,
+      0.04,
+      2.0,
+      1.0
+    ],
+    [
+      3.6411999026148423,
+      0.04,
+      3.0,
+      2.4
+    ],
+    [
+      4.086056747115084,
+      0.04,
+      1.0,
+      1.6
+    ],
+    [
+      4.432032337239224,
+      0.09,
+      2.0,
+      2.4
+    ],
+    [
+      4.530628575377426,
+      0.09,
+      1.0,
+      3.3
+    ],
+    [
+      4.579814302472659,
+      0.04,
+      4.0,
+      1.0
+    ],
+    [
+      4.88838986628168,
+      0.3,
+      2.0,
+      1.0
+    ],
+    [
+      4.981501030993668,
+      0.09,
+      3.0,
+      1.6
+    ],
+    [
+      5.080110932014681,
+      0.18,
+      3.0,
+      1.6
+    ],
+    [
+      5.2777034147960515,
+      0.3,
+      4.0,
+      2.4
+    ],
+    [
+      5.4099285853091645,
+      0.18,
+      1.0,
+      1.0
+    ],
+    [
+      5.519569858697312,
+      0.09,
+      1.0,
+      1.0
+    ],
+    [
+      5.598565248102072,
+      0.3,
+      3.0,
+      1.0
+    ],
+    [
+      5.711067924557822,
+      0.18,
+      4.0,
+      1.0
+    ],
+    [
+      5.73468904049247,
+      0.3,
+      1.0,
+      1.0
+    ],
+    [
+      5.819733359553382,
+      0.04,
+      1.0,
+      1.0
+    ],
+    [
+      5.979544859879643,
+      0.3,
+      2.0,
+      2.4
+    ],
+    [
+      6.140511567297291,
+      0.04,
+      4.0,
+      1.6
+    ],
+    [
+      6.453939716570356,
+      0.3,
+      3.0,
+      2.4
+    ],
+    [
+      7.417831450926445,
+      0.3,
+      4.0,
+      1.0
+    ],
+    [
+      7.827637269772258,
+      0.04,
+      3.0,
+      3.3
+    ],
+    [
+      8.305028776063473,
+      0.18,
+      2.0,
+      2.4
+    ],
+    [
+      9.228633817660581,
+      0.3,
+      1.0,
+      3.3
+    ],
+    [
+      9.231906777799828,
+      0.18,
+      4.0,
+      1.6
+    ],
+    [
+      9.767731418065347,
+      0.18,
+      1.0,
+      3.3
+    ],
+    [
+      10.195718290948788,
+      0.04,
+      4.0,
+      2.4
+    ],
+    [
+      10.57089873185235,
+      0.09,
+      4.0,
+      1.0
+    ],
+    [
+      11.816267617710997,
+      0.3,
+      4.0,
+      3.3
+    ],
+    [
+      12.556936755189724,
+      0.09,
+      2.0,
+      3.3
+    ],
+    [
+      12.920667144425172,
+      0.09,
+      3.0,
+      2.4
+    ],
+    [
+      14.15903690959174,
+      0.3,
+      2.0,
+      3.3
+    ],
+    [
+      14.513756004770022,
+      0.3,
+      3.0,
+      3.3
+    ],
+    [
+      15.162008029037843,
+      0.18,
+      3.0,
+      2.4
+    ],
+    [
+      15.270288991072675,
+      0.09,
+      4.0,
+      1.6
+    ],
+    [
+      16.901644969496967,
+      0.04,
+      4.0,
+      3.3
+    ],
+    [
+      20.088470311801565,
+      0.18,
+      4.0,
+      2.4
+    ],
+    [
+      20.551514512634835,
+      0.18,
+      2.0,
+      3.3
+    ],
+    [
+      25.991146874963007,
+      0.09,
+      3.0,
+      3.3
+    ],
+    [
+      26.516269136200673,
+      0.09,
+      4.0,
+      2.4
+    ],
+    [
+      30.319772389022162,
+      0.18,
+      3.0,
+      3.3
+    ],
+    [
+      35.93703624704646,
+      0.18,
+      4.0,
+      3.3
+    ],
+    [
+      43.12316265378762,
+      0.09,
+      4.0,
+      3.3
+    ]
+  ],
+  "models": {
+    "HN": {
+      "attempted": 7,
+      "valid_training": 7,
+      "fit_candidates": [
+        {
+          "id": 2,
+          "rmse_calibration_strikes": 10.482936042218588,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.0,
+              "fast_persistence": 0.0,
+              "slow_persistence": 0.0,
+              "fast_noise": 0.0,
+              "slow_noise": 0.0,
+              "stress_probability": 0.0,
+              "stress_shift": 0.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": {
+              "omega": 4.418390358855479e-08,
+              "beta": 0.8891216024869646,
+              "alpha": 6.626714188982565e-06,
+              "gamma": 88.68893715186023,
+              "equity_premium": 3.216564152029477
+            }
+          }
+        },
+        {
+          "id": 3,
+          "rmse_calibration_strikes": 10.486165949690973,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.0,
+              "fast_persistence": 0.0,
+              "slow_persistence": 0.0,
+              "fast_noise": 0.0,
+              "slow_noise": 0.0,
+              "stress_probability": 0.0,
+              "stress_shift": 0.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": {
+              "omega": 4.744261031573268e-08,
+              "beta": 0.8850282387749252,
+              "alpha": 7.115455933211711e-06,
+              "gamma": 85.39160696102367,
+              "equity_premium": 3.216564152029477
+            }
+          }
+        },
+        {
+          "id": 4,
+          "rmse_calibration_strikes": 10.509809626609494,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.0,
+              "fast_persistence": 0.0,
+              "slow_persistence": 0.0,
+              "fast_noise": 0.0,
+              "slow_noise": 0.0,
+              "stress_probability": 0.0,
+              "stress_shift": 0.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": {
+              "omega": 6.339254873348206e-08,
+              "beta": 0.8903305658741647,
+              "alpha": 6.939668288236959e-06,
+              "gamma": 83.67967554026772,
+              "equity_premium": 1.0644579547927429
+            }
+          }
+        },
+        {
+          "id": 5,
+          "rmse_calibration_strikes": 10.676295404584348,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.0,
+              "fast_persistence": 0.0,
+              "slow_persistence": 0.0,
+              "fast_noise": 0.0,
+              "slow_noise": 0.0,
+              "stress_probability": 0.0,
+              "stress_shift": 0.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": {
+              "omega": 6.339254873348206e-08,
+              "beta": 0.8484384126538325,
+              "alpha": 6.939668288236959e-06,
+              "gamma": 114.18804643436616,
+              "equity_premium": 1.0644579547927429
+            }
+          }
+        },
+        {
+          "id": 6,
+          "rmse_calibration_strikes": 10.882432987422321,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.0,
+              "fast_persistence": 0.0,
+              "slow_persistence": 0.0,
+              "fast_noise": 0.0,
+              "slow_noise": 0.0,
+              "stress_probability": 0.0,
+              "stress_shift": 0.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": {
+              "omega": 1.6502822784800174e-06,
+              "beta": 0.8484384126538325,
+              "alpha": 5.352778558490424e-06,
+              "gamma": 130.017065676973,
+              "equity_premium": 1.0644579547927429
+            }
+          }
+        },
+        {
+          "id": 7,
+          "rmse_calibration_strikes": 12.261693008933085,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.0,
+              "fast_persistence": 0.0,
+              "slow_persistence": 0.0,
+              "fast_noise": 0.0,
+              "slow_noise": 0.0,
+              "stress_probability": 0.0,
+              "stress_shift": 0.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": {
+              "omega": 4.309163905632803e-06,
+              "beta": 0.8484384126538325,
+              "alpha": 2.6938969313376376e-06,
+              "gamma": 183.27343140129662,
+              "equity_premium": 1.0644579547927429
+            }
+          }
+        },
+        {
+          "id": 1,
+          "rmse_calibration_strikes": 14.814174770239719,
+          "spec": {
+            "physical_scale": 1.4,
+            "risk": {
+              "level": 0.0,
+              "fast_persistence": 0.0,
+              "slow_persistence": 0.0,
+              "fast_noise": 0.0,
+              "slow_noise": 0.0,
+              "stress_probability": 0.0,
+              "stress_shift": 0.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        }
+      ],
+      "validation": [
+        {
+          "id": 1,
+          "rmse": 21.724420061853507,
+          "training_rmse": 14.814174770239719
+        },
+        {
+          "id": 3,
+          "rmse": 24.954434849550097,
+          "training_rmse": 10.486165949690973
+        },
+        {
+          "id": 2,
+          "rmse": 25.020492655964574,
+          "training_rmse": 10.482936042218588
+        },
+        {
+          "id": 5,
+          "rmse": 25.083010955080137,
+          "training_rmse": 10.676295404584348
+        },
+        {
+          "id": 4,
+          "rmse": 25.384785999693833,
+          "training_rmse": 10.509809626609494
+        },
+        {
+          "id": 6,
+          "rmse": 25.681917158257697,
+          "training_rmse": 10.882432987422321
+        },
+        {
+          "id": 7,
+          "rmse": 27.33169819248545,
+          "training_rmse": 12.261693008933085
+        }
+      ],
+      "selected_id": 1,
+      "validation_rmse": 21.724420061853507,
+      "spec": {
+        "physical_scale": 1.4,
+        "risk": {
+          "level": 0.0,
+          "fast_persistence": 0.0,
+          "slow_persistence": 0.0,
+          "fast_noise": 0.0,
+          "slow_noise": 0.0,
+          "stress_probability": 0.0,
+          "stress_shift": 0.0,
+          "stress_scale": 1.0
+        },
+        "error_sd": 0.24,
+        "error_corr": 0.55,
+        "physical_override": null
+      },
+      "variance_scale_search": {
+        "attempted": 7,
+        "valid_training": 7,
+        "fit_candidates": [
+          {
+            "id": 2,
+            "rmse_calibration_strikes": 10.861771373887853,
+            "spec": {
+              "physical_scale": 0.9,
+              "risk": {
+                "level": 0.0,
+                "fast_persistence": 0.0,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.0,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 3,
+            "rmse_calibration_strikes": 11.195831590588,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": 0.0,
+                "fast_persistence": 0.0,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.0,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 1,
+            "rmse_calibration_strikes": 11.304416545835734,
+            "spec": {
+              "physical_scale": 0.72,
+              "risk": {
+                "level": 0.0,
+                "fast_persistence": 0.0,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.0,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 4,
+            "rmse_calibration_strikes": 12.510203883538363,
+            "spec": {
+              "physical_scale": 1.18,
+              "risk": {
+                "level": 0.0,
+                "fast_persistence": 0.0,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.0,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 5,
+            "rmse_calibration_strikes": 14.814174770239719,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": 0.0,
+                "fast_persistence": 0.0,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.0,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 6,
+            "rmse_calibration_strikes": 18.41193226922963,
+            "spec": {
+              "physical_scale": 1.7,
+              "risk": {
+                "level": 0.0,
+                "fast_persistence": 0.0,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.0,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 7,
+            "rmse_calibration_strikes": 22.101457184328872,
+            "spec": {
+              "physical_scale": 2.0,
+              "risk": {
+                "level": 0.0,
+                "fast_persistence": 0.0,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.0,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          }
+        ],
+        "validation": [
+          {
+            "id": 5,
+            "rmse": 21.724420061853507,
+            "training_rmse": 14.814174770239719
+          },
+          {
+            "id": 4,
+            "rmse": 22.334643333905326,
+            "training_rmse": 12.510203883538363
+          },
+          {
+            "id": 6,
+            "rmse": 22.641099462608498,
+            "training_rmse": 18.41193226922963
+          },
+          {
+            "id": 3,
+            "rmse": 23.831342618817196,
+            "training_rmse": 11.195831590588
+          },
+          {
+            "id": 7,
+            "rmse": 24.92553766790173,
+            "training_rmse": 22.101457184328872
+          },
+          {
+            "id": 2,
+            "rmse": 25.088978403898768,
+            "training_rmse": 10.861771373887853
+          },
+          {
+            "id": 1,
+            "rmse": 28.180762158089593,
+            "training_rmse": 11.304416545835734
+          }
+        ],
+        "selected_id": 5,
+        "validation_rmse": 21.724420061853507,
+        "spec": {
+          "physical_scale": 1.4,
+          "risk": {
+            "level": 0.0,
+            "fast_persistence": 0.0,
+            "slow_persistence": 0.0,
+            "fast_noise": 0.0,
+            "slow_noise": 0.0,
+            "stress_probability": 0.0,
+            "stress_shift": 0.0,
+            "stress_scale": 1.0
+          },
+          "error_sd": 0.24,
+          "error_corr": 0.55,
+          "physical_override": null
+        }
+      }
+    },
+    "HT": {
+      "attempted": 7,
+      "valid_training": 7,
+      "fit_candidates": [
+        {
+          "id": 2,
+          "rmse_calibration_strikes": 9.309033979181894,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.10959684811217905,
+              "fast_persistence": 0.7918174692487473,
+              "slow_persistence": 0.0,
+              "fast_noise": 0.17764391544244523,
+              "slow_noise": 0.0,
+              "stress_probability": 0.0,
+              "stress_shift": 0.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.28237031509915544,
+            "error_corr": 0.34170501080905286,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 3,
+          "rmse_calibration_strikes": 9.318162877388321,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.10959684811217905,
+              "fast_persistence": 0.8147375734064536,
+              "slow_persistence": 0.0,
+              "fast_noise": 0.16940753139412765,
+              "slow_noise": 0.0,
+              "stress_probability": 0.0,
+              "stress_shift": 0.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.28237031509915544,
+            "error_corr": 0.34170501080905286,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 4,
+          "rmse_calibration_strikes": 9.328798543859193,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.11318439270917852,
+              "fast_persistence": 0.8110357233382546,
+              "slow_persistence": 0.0,
+              "fast_noise": 0.15955564155486499,
+              "slow_noise": 0.0,
+              "stress_probability": 0.0,
+              "stress_shift": 0.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.2592227807948818,
+            "error_corr": 0.46362714074367684,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 5,
+          "rmse_calibration_strikes": 9.355133310286641,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.1534283164818917,
+              "fast_persistence": 0.8342841021937343,
+              "slow_persistence": 0.0,
+              "fast_noise": 0.15955564155486499,
+              "slow_noise": 0.0,
+              "stress_probability": 0.0,
+              "stress_shift": 0.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.2635561144776088,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 6,
+          "rmse_calibration_strikes": 9.374880409586389,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.1534283164818917,
+              "fast_persistence": 0.8588345620384512,
+              "slow_persistence": 0.0,
+              "fast_noise": 0.15,
+              "slow_noise": 0.0,
+              "stress_probability": 0.0,
+              "stress_shift": 0.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 1,
+          "rmse_calibration_strikes": 9.501447369990803,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.04062678580039025,
+              "fast_persistence": 0.9,
+              "slow_persistence": 0.0,
+              "fast_noise": 0.15,
+              "slow_noise": 0.0,
+              "stress_probability": 0.0,
+              "stress_shift": 0.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 7,
+          "rmse_calibration_strikes": 9.522762081958946,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.11318439270917852,
+              "fast_persistence": 0.8067023895958184,
+              "slow_persistence": 0.0,
+              "fast_noise": 0.16940753139412765,
+              "slow_noise": 0.0,
+              "stress_probability": 0.0,
+              "stress_shift": 0.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.5211648117874232,
+            "error_corr": 0.46362714074367684,
+            "physical_override": null
+          }
+        }
+      ],
+      "validation": [
+        {
+          "id": 1,
+          "rmse": 16.50564298376209,
+          "training_rmse": 9.501447369990803
+        },
+        {
+          "id": 3,
+          "rmse": 17.710710833635453,
+          "training_rmse": 9.318162877388321
+        },
+        {
+          "id": 6,
+          "rmse": 17.786236061428603,
+          "training_rmse": 9.374880409586389
+        },
+        {
+          "id": 2,
+          "rmse": 17.88079685023604,
+          "training_rmse": 9.309033979181894
+        },
+        {
+          "id": 4,
+          "rmse": 18.04316353207639,
+          "training_rmse": 9.328798543859193
+        },
+        {
+          "id": 5,
+          "rmse": 18.303856762450913,
+          "training_rmse": 9.355133310286641
+        },
+        {
+          "id": 7,
+          "rmse": 20.174723198694895,
+          "training_rmse": 9.522762081958946
+        }
+      ],
+      "selected_id": 1,
+      "validation_rmse": 16.50564298376209,
+      "spec": {
+        "physical_scale": 1.0,
+        "risk": {
+          "level": -0.04062678580039025,
+          "fast_persistence": 0.9,
+          "slow_persistence": 0.0,
+          "fast_noise": 0.15,
+          "slow_noise": 0.0,
+          "stress_probability": 0.0,
+          "stress_shift": 0.0,
+          "stress_scale": 1.0
+        },
+        "error_sd": 0.24,
+        "error_corr": 0.55,
+        "physical_override": null
+      },
+      "initial_search": {
+        "attempted": 72,
+        "valid_training": 72,
+        "fit_candidates": [
+          {
+            "id": 35,
+            "rmse_calibration_strikes": 9.424714209740355,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.18062678580039027,
+                "fast_persistence": 0.88,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.15,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.3,
+              "error_corr": 0.8,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 50,
+            "rmse_calibration_strikes": 9.43130324546904,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.23174376611758218,
+                "fast_persistence": 0.68,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.25,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 71,
+            "rmse_calibration_strikes": 9.43569732037184,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.3717437661175822,
+                "fast_persistence": 0.88,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.15,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.3,
+              "error_corr": 0.8,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 14,
+            "rmse_calibration_strikes": 9.445424374043707,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.04062678580039025,
+                "fast_persistence": 0.68,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.25,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 56,
+            "rmse_calibration_strikes": 9.483561782818258,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.23174376611758218,
+                "fast_persistence": 0.9,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.15,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 12,
+            "rmse_calibration_strikes": 9.493316103794426,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.04062678580039025,
+                "fast_persistence": 0.68,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.15,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 48,
+            "rmse_calibration_strikes": 9.498748324533947,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.23174376611758218,
+                "fast_persistence": 0.68,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.15,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 20,
+            "rmse_calibration_strikes": 9.501447369990803,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.04062678580039025,
+                "fast_persistence": 0.9,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.15,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 54,
+            "rmse_calibration_strikes": 9.582712636293481,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.23174376611758218,
+                "fast_persistence": 0.9,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.065,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 18,
+            "rmse_calibration_strikes": 9.584114070407383,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.04062678580039025,
+                "fast_persistence": 0.9,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.065,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 19,
+            "rmse_calibration_strikes": 9.66110649060575,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.3806267858003903,
+                "fast_persistence": 0.9,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.15,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 72,
+            "rmse_calibration_strikes": 9.664579686789638,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.3717437661175822,
+                "fast_persistence": 0.98,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.15,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.3,
+              "error_corr": 0.8,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 6,
+            "rmse_calibration_strikes": 9.665061242503027,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.04062678580039025,
+                "fast_persistence": 0.4,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.25,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 42,
+            "rmse_calibration_strikes": 9.666573314247144,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.23174376611758218,
+                "fast_persistence": 0.4,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.25,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 55,
+            "rmse_calibration_strikes": 9.667781640857473,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.5717437661175822,
+                "fast_persistence": 0.9,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.15,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 36,
+            "rmse_calibration_strikes": 9.68453216756776,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.18062678580039027,
+                "fast_persistence": 0.98,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.15,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.3,
+              "error_corr": 0.8,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 15,
+            "rmse_calibration_strikes": 9.698128223166032,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.3806267858003903,
+                "fast_persistence": 0.68,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.4,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 51,
+            "rmse_calibration_strikes": 9.710548948514207,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.5717437661175822,
+                "fast_persistence": 0.68,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.4,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 62,
+            "rmse_calibration_strikes": 9.764323694860096,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.23174376611758218,
+                "fast_persistence": 0.985,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.065,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 61,
+            "rmse_calibration_strikes": 9.766664872596577,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.5717437661175822,
+                "fast_persistence": 0.985,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.065,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 25,
+            "rmse_calibration_strikes": 9.776060024569281,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.3806267858003903,
+                "fast_persistence": 0.985,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.065,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 26,
+            "rmse_calibration_strikes": 9.779215096613491,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.04062678580039025,
+                "fast_persistence": 0.985,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.065,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 44,
+            "rmse_calibration_strikes": 9.813486987382564,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.23174376611758218,
+                "fast_persistence": 0.4,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.4,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 8,
+            "rmse_calibration_strikes": 9.84347425304239,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.04062678580039025,
+                "fast_persistence": 0.4,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.4,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 63,
+            "rmse_calibration_strikes": 9.862696410616158,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.5717437661175822,
+                "fast_persistence": 0.985,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.15,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 57,
+            "rmse_calibration_strikes": 9.887370743456284,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.5717437661175822,
+                "fast_persistence": 0.9,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.25,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 27,
+            "rmse_calibration_strikes": 9.890250353427055,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.3806267858003903,
+                "fast_persistence": 0.985,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.15,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 69,
+            "rmse_calibration_strikes": 9.903734798978698,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.3717437661175822,
+                "fast_persistence": 0.88,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.15,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.16,
+              "error_corr": 0.35,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 21,
+            "rmse_calibration_strikes": 9.913718953234433,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.3806267858003903,
+                "fast_persistence": 0.9,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.25,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 64,
+            "rmse_calibration_strikes": 9.924274355438467,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.23174376611758218,
+                "fast_persistence": 0.985,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.15,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 4,
+            "rmse_calibration_strikes": 9.92720977976233,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.04062678580039025,
+                "fast_persistence": 0.4,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.15,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 33,
+            "rmse_calibration_strikes": 9.932198253447297,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.18062678580039027,
+                "fast_persistence": 0.88,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.15,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.16,
+              "error_corr": 0.35,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 40,
+            "rmse_calibration_strikes": 9.94124111410392,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.23174376611758218,
+                "fast_persistence": 0.4,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.15,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 28,
+            "rmse_calibration_strikes": 9.954237305598486,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.04062678580039025,
+                "fast_persistence": 0.985,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.15,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 10,
+            "rmse_calibration_strikes": 9.988208717925904,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.04062678580039025,
+                "fast_persistence": 0.68,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.065,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 46,
+            "rmse_calibration_strikes": 10.003339741988597,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.23174376611758218,
+                "fast_persistence": 0.68,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.065,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 58,
+            "rmse_calibration_strikes": 10.16361652883141,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.23174376611758218,
+                "fast_persistence": 0.9,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.25,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 13,
+            "rmse_calibration_strikes": 10.171204366819211,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.3806267858003903,
+                "fast_persistence": 0.68,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.25,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 22,
+            "rmse_calibration_strikes": 10.210057739619629,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.04062678580039025,
+                "fast_persistence": 0.9,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.25,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 49,
+            "rmse_calibration_strikes": 10.221916038684181,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.5717437661175822,
+                "fast_persistence": 0.68,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.25,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 52,
+            "rmse_calibration_strikes": 10.243893776608736,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.23174376611758218,
+                "fast_persistence": 0.68,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.4,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 16,
+            "rmse_calibration_strikes": 10.300473273557836,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.04062678580039025,
+                "fast_persistence": 0.68,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.4,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 7,
+            "rmse_calibration_strikes": 10.342136074385996,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.3806267858003903,
+                "fast_persistence": 0.4,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.4,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 2,
+            "rmse_calibration_strikes": 10.382808132119129,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.04062678580039025,
+                "fast_persistence": 0.4,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.065,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 38,
+            "rmse_calibration_strikes": 10.401133081971508,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.23174376611758218,
+                "fast_persistence": 0.4,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.065,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 43,
+            "rmse_calibration_strikes": 10.415072882609799,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.5717437661175822,
+                "fast_persistence": 0.4,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.4,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 17,
+            "rmse_calibration_strikes": 10.431115143694717,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.3806267858003903,
+                "fast_persistence": 0.9,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.065,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 53,
+            "rmse_calibration_strikes": 10.473778472967345,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.5717437661175822,
+                "fast_persistence": 0.9,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.065,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 70,
+            "rmse_calibration_strikes": 10.99429825858894,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.3717437661175822,
+                "fast_persistence": 0.98,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.15,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.16,
+              "error_corr": 0.35,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 65,
+            "rmse_calibration_strikes": 10.994939901520894,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.5717437661175822,
+                "fast_persistence": 0.985,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.25,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 11,
+            "rmse_calibration_strikes": 11.033047385997829,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.3806267858003903,
+                "fast_persistence": 0.68,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.15,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 34,
+            "rmse_calibration_strikes": 11.051471981220645,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.18062678580039027,
+                "fast_persistence": 0.98,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.15,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.16,
+              "error_corr": 0.35,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 29,
+            "rmse_calibration_strikes": 11.054793868039804,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.3806267858003903,
+                "fast_persistence": 0.985,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.25,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 47,
+            "rmse_calibration_strikes": 11.107612580907148,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.5717437661175822,
+                "fast_persistence": 0.68,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.15,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 66,
+            "rmse_calibration_strikes": 11.11860868376951,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.23174376611758218,
+                "fast_persistence": 0.985,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.25,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 30,
+            "rmse_calibration_strikes": 11.18046887983324,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.04062678580039025,
+                "fast_persistence": 0.985,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.25,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 5,
+            "rmse_calibration_strikes": 11.42448006496473,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.3806267858003903,
+                "fast_persistence": 0.4,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.25,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 41,
+            "rmse_calibration_strikes": 11.517663365390137,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.5717437661175822,
+                "fast_persistence": 0.4,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.25,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 59,
+            "rmse_calibration_strikes": 11.682992501160415,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.5717437661175822,
+                "fast_persistence": 0.9,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.4,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 23,
+            "rmse_calibration_strikes": 11.767286721810693,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.3806267858003903,
+                "fast_persistence": 0.9,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.4,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 3,
+            "rmse_calibration_strikes": 12.34979557129951,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.3806267858003903,
+                "fast_persistence": 0.4,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.15,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 9,
+            "rmse_calibration_strikes": 12.357390872432097,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.3806267858003903,
+                "fast_persistence": 0.68,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.065,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 39,
+            "rmse_calibration_strikes": 12.455898091432616,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.5717437661175822,
+                "fast_persistence": 0.4,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.15,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 45,
+            "rmse_calibration_strikes": 12.457557814746718,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.5717437661175822,
+                "fast_persistence": 0.68,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.065,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 60,
+            "rmse_calibration_strikes": 12.664114224904555,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.23174376611758218,
+                "fast_persistence": 0.9,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.4,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 24,
+            "rmse_calibration_strikes": 12.768696194789326,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.04062678580039025,
+                "fast_persistence": 0.9,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.4,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 1,
+            "rmse_calibration_strikes": 13.308252125717852,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.3806267858003903,
+                "fast_persistence": 0.4,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.065,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 37,
+            "rmse_calibration_strikes": 13.426664042313893,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.5717437661175822,
+                "fast_persistence": 0.4,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.065,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 67,
+            "rmse_calibration_strikes": 14.694456565388272,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.5717437661175822,
+                "fast_persistence": 0.985,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.4,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 31,
+            "rmse_calibration_strikes": 14.821305023304243,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.3806267858003903,
+                "fast_persistence": 0.985,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.4,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 68,
+            "rmse_calibration_strikes": 14.941927440405093,
+            "spec": {
+              "physical_scale": 1.4,
+              "risk": {
+                "level": -0.23174376611758218,
+                "fast_persistence": 0.985,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.4,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          },
+          {
+            "id": 32,
+            "rmse_calibration_strikes": 15.071374912021298,
+            "spec": {
+              "physical_scale": 1.0,
+              "risk": {
+                "level": -0.04062678580039025,
+                "fast_persistence": 0.985,
+                "slow_persistence": 0.0,
+                "fast_noise": 0.4,
+                "slow_noise": 0.0,
+                "stress_probability": 0.0,
+                "stress_shift": 0.0,
+                "stress_scale": 1.0
+              },
+              "error_sd": 0.24,
+              "error_corr": 0.55,
+              "physical_override": null
+            }
+          }
+        ],
+        "validation": [
+          {
+            "id": 20,
+            "rmse": 16.50564298376209,
+            "training_rmse": 9.501447369990803
+          },
+          {
+            "id": 56,
+            "rmse": 16.536545920686876,
+            "training_rmse": 9.483561782818258
+          },
+          {
+            "id": 14,
+            "rmse": 17.17619758445281,
+            "training_rmse": 9.445424374043707
+          },
+          {
+            "id": 50,
+            "rmse": 17.272636933561223,
+            "training_rmse": 9.43130324546904
+          },
+          {
+            "id": 35,
+            "rmse": 18.746776668305646,
+            "training_rmse": 9.424714209740355
+          },
+          {
+            "id": 71,
+            "rmse": 18.838342933881847,
+            "training_rmse": 9.43569732037184
+          },
+          {
+            "id": 12,
+            "rmse": 19.021075564511516,
+            "training_rmse": 9.493316103794426
+          },
+          {
+            "id": 48,
+            "rmse": 19.151652934016944,
+            "training_rmse": 9.498748324533947
+          }
+        ],
+        "selected_id": 20,
+        "validation_rmse": 16.50564298376209,
+        "spec": {
+          "physical_scale": 1.0,
+          "risk": {
+            "level": -0.04062678580039025,
+            "fast_persistence": 0.9,
+            "slow_persistence": 0.0,
+            "fast_noise": 0.15,
+            "slow_noise": 0.0,
+            "stress_probability": 0.0,
+            "stress_shift": 0.0,
+            "stress_scale": 1.0
+          },
+          "error_sd": 0.24,
+          "error_corr": 0.55,
+          "physical_override": null
+        }
+      }
+    },
+    "TwoSpeed": {
+      "attempted": 6,
+      "valid_training": 6,
+      "fit_candidates": [
+        {
+          "id": 2,
+          "rmse_calibration_strikes": 9.363423654191058,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.04062678580039025,
+              "fast_persistence": 0.5,
+              "slow_persistence": 0.965,
+              "fast_noise": 0.10312500000000001,
+              "slow_noise": 0.08437499999999999,
+              "stress_probability": 0.0,
+              "stress_shift": 0.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 3,
+          "rmse_calibration_strikes": 9.420017525791383,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.04062678580039025,
+              "fast_persistence": 0.74,
+              "slow_persistence": 0.987,
+              "fast_noise": 0.08399999999999999,
+              "slow_noise": 0.036000000000000004,
+              "stress_probability": 0.0,
+              "stress_shift": 0.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 1,
+          "rmse_calibration_strikes": 9.426886260790651,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.04062678580039025,
+              "fast_persistence": 0.5,
+              "slow_persistence": 0.965,
+              "fast_noise": 0.066,
+              "slow_noise": 0.05399999999999999,
+              "stress_probability": 0.0,
+              "stress_shift": 0.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 4,
+          "rmse_calibration_strikes": 9.46485070679734,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.04062678580039025,
+              "fast_persistence": 0.74,
+              "slow_persistence": 0.987,
+              "fast_noise": 0.13124999999999998,
+              "slow_noise": 0.05625000000000001,
+              "stress_probability": 0.0,
+              "stress_shift": 0.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 5,
+          "rmse_calibration_strikes": 9.697151887609794,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.04062678580039025,
+              "fast_persistence": 0.9,
+              "slow_persistence": 0.995,
+              "fast_noise": 0.048,
+              "slow_noise": 0.072,
+              "stress_probability": 0.0,
+              "stress_shift": 0.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 6,
+          "rmse_calibration_strikes": 10.092929899189112,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.04062678580039025,
+              "fast_persistence": 0.9,
+              "slow_persistence": 0.995,
+              "fast_noise": 0.07500000000000001,
+              "slow_noise": 0.11249999999999999,
+              "stress_probability": 0.0,
+              "stress_shift": 0.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        }
+      ],
+      "validation": [
+        {
+          "id": 4,
+          "rmse": 15.92348524635057,
+          "training_rmse": 9.46485070679734
+        },
+        {
+          "id": 2,
+          "rmse": 16.25565790855464,
+          "training_rmse": 9.363423654191058
+        },
+        {
+          "id": 3,
+          "rmse": 16.98393136134301,
+          "training_rmse": 9.420017525791383
+        },
+        {
+          "id": 1,
+          "rmse": 17.400284267042522,
+          "training_rmse": 9.426886260790651
+        }
+      ],
+      "selected_id": 4,
+      "validation_rmse": 15.92348524635057,
+      "spec": {
+        "physical_scale": 1.0,
+        "risk": {
+          "level": -0.04062678580039025,
+          "fast_persistence": 0.74,
+          "slow_persistence": 0.987,
+          "fast_noise": 0.13124999999999998,
+          "slow_noise": 0.05625000000000001,
+          "stress_probability": 0.0,
+          "stress_shift": 0.0,
+          "stress_scale": 1.0
+        },
+        "error_sd": 0.24,
+        "error_corr": 0.55,
+        "physical_override": null
+      }
+    },
+    "Mixture": {
+      "attempted": 8,
+      "valid_training": 8,
+      "fit_candidates": [
+        {
+          "id": 7,
+          "rmse_calibration_strikes": 8.817434444383446,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.9,
+              "slow_persistence": 0.0,
+              "fast_noise": 0.15,
+              "slow_noise": 0.0,
+              "stress_probability": 0.18,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 4,
+          "rmse_calibration_strikes": 8.882386660705244,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.9,
+              "slow_persistence": 0.0,
+              "fast_noise": 0.15,
+              "slow_noise": 0.0,
+              "stress_probability": 0.04,
+              "stress_shift": 3.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 3,
+          "rmse_calibration_strikes": 8.884846272845772,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.9,
+              "slow_persistence": 0.0,
+              "fast_noise": 0.15,
+              "slow_noise": 0.0,
+              "stress_probability": 0.04,
+              "stress_shift": 3.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 8,
+          "rmse_calibration_strikes": 8.934969440027459,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.9,
+              "slow_persistence": 0.0,
+              "fast_noise": 0.15,
+              "slow_noise": 0.0,
+              "stress_probability": 0.18,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 1,
+          "rmse_calibration_strikes": 8.935357172991717,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.9,
+              "slow_persistence": 0.0,
+              "fast_noise": 0.15,
+              "slow_noise": 0.0,
+              "stress_probability": 0.09,
+              "stress_shift": 2.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 2,
+          "rmse_calibration_strikes": 8.982052273963332,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.9,
+              "slow_persistence": 0.0,
+              "fast_noise": 0.15,
+              "slow_noise": 0.0,
+              "stress_probability": 0.09,
+              "stress_shift": 2.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 5,
+          "rmse_calibration_strikes": 9.270962927278893,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.9,
+              "slow_persistence": 0.0,
+              "fast_noise": 0.15,
+              "slow_noise": 0.0,
+              "stress_probability": 0.3,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 6,
+          "rmse_calibration_strikes": 9.657783883528992,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.9,
+              "slow_persistence": 0.0,
+              "fast_noise": 0.15,
+              "slow_noise": 0.0,
+              "stress_probability": 0.3,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        }
+      ],
+      "validation": [
+        {
+          "id": 4,
+          "rmse": 14.98085009561922,
+          "training_rmse": 8.882386660705244
+        },
+        {
+          "id": 8,
+          "rmse": 15.150008319170263,
+          "training_rmse": 8.934969440027459
+        },
+        {
+          "id": 1,
+          "rmse": 15.1758389218602,
+          "training_rmse": 8.935357172991717
+        },
+        {
+          "id": 3,
+          "rmse": 15.605240635769507,
+          "training_rmse": 8.884846272845772
+        },
+        {
+          "id": 7,
+          "rmse": 15.614917650260741,
+          "training_rmse": 8.817434444383446
+        }
+      ],
+      "selected_id": 4,
+      "validation_rmse": 14.98085009561922,
+      "spec": {
+        "physical_scale": 1.0,
+        "risk": {
+          "level": 0.19937321419960974,
+          "fast_persistence": 0.9,
+          "slow_persistence": 0.0,
+          "fast_noise": 0.15,
+          "slow_noise": 0.0,
+          "stress_probability": 0.04,
+          "stress_shift": 3.0,
+          "stress_scale": 1.0
+        },
+        "error_sd": 0.24,
+        "error_corr": 0.55,
+        "physical_override": null
+      }
+    },
+    "Better": {
+      "attempted": 48,
+      "valid_training": 48,
+      "fit_candidates": [
+        {
+          "id": 44,
+          "rmse_calibration_strikes": 8.664631993626667,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.5,
+              "slow_persistence": 0.965,
+              "fast_noise": 0.10312500000000001,
+              "slow_noise": 0.08437499999999999,
+              "stress_probability": 0.18,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 20,
+          "rmse_calibration_strikes": 8.669083440628365,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.5,
+              "slow_persistence": 0.965,
+              "fast_noise": 0.10312500000000001,
+              "slow_noise": 0.08437499999999999,
+              "stress_probability": 0.04,
+              "stress_shift": 3.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 38,
+          "rmse_calibration_strikes": 8.691400997331424,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.5,
+              "slow_persistence": 0.965,
+              "fast_noise": 0.10312500000000001,
+              "slow_noise": 0.08437499999999999,
+              "stress_probability": 0.18,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 14,
+          "rmse_calibration_strikes": 8.751299916940697,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.5,
+              "slow_persistence": 0.965,
+              "fast_noise": 0.10312500000000001,
+              "slow_noise": 0.08437499999999999,
+              "stress_probability": 0.04,
+              "stress_shift": 3.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 46,
+          "rmse_calibration_strikes": 8.75341864771832,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.74,
+              "slow_persistence": 0.987,
+              "fast_noise": 0.13124999999999998,
+              "slow_noise": 0.05625000000000001,
+              "stress_probability": 0.18,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 8,
+          "rmse_calibration_strikes": 8.776370058449753,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.5,
+              "slow_persistence": 0.965,
+              "fast_noise": 0.10312500000000001,
+              "slow_noise": 0.08437499999999999,
+              "stress_probability": 0.09,
+              "stress_shift": 2.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 45,
+          "rmse_calibration_strikes": 8.779656243711164,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.74,
+              "slow_persistence": 0.987,
+              "fast_noise": 0.08399999999999999,
+              "slow_noise": 0.036000000000000004,
+              "stress_probability": 0.18,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 22,
+          "rmse_calibration_strikes": 8.795599001220218,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.74,
+              "slow_persistence": 0.987,
+              "fast_noise": 0.13124999999999998,
+              "slow_noise": 0.05625000000000001,
+              "stress_probability": 0.04,
+              "stress_shift": 3.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 19,
+          "rmse_calibration_strikes": 8.796469703393937,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.5,
+              "slow_persistence": 0.965,
+              "fast_noise": 0.066,
+              "slow_noise": 0.05399999999999999,
+              "stress_probability": 0.04,
+              "stress_shift": 3.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 21,
+          "rmse_calibration_strikes": 8.798785137027123,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.74,
+              "slow_persistence": 0.987,
+              "fast_noise": 0.08399999999999999,
+              "slow_noise": 0.036000000000000004,
+              "stress_probability": 0.04,
+              "stress_shift": 3.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 40,
+          "rmse_calibration_strikes": 8.801297177664615,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.74,
+              "slow_persistence": 0.987,
+              "fast_noise": 0.13124999999999998,
+              "slow_noise": 0.05625000000000001,
+              "stress_probability": 0.18,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 37,
+          "rmse_calibration_strikes": 8.81154906170368,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.5,
+              "slow_persistence": 0.965,
+              "fast_noise": 0.066,
+              "slow_noise": 0.05399999999999999,
+              "stress_probability": 0.18,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 9,
+          "rmse_calibration_strikes": 8.811635017454917,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.74,
+              "slow_persistence": 0.987,
+              "fast_noise": 0.08399999999999999,
+              "slow_noise": 0.036000000000000004,
+              "stress_probability": 0.09,
+              "stress_shift": 2.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 7,
+          "rmse_calibration_strikes": 8.822354928852963,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.5,
+              "slow_persistence": 0.965,
+              "fast_noise": 0.066,
+              "slow_noise": 0.05399999999999999,
+              "stress_probability": 0.09,
+              "stress_shift": 2.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 39,
+          "rmse_calibration_strikes": 8.829858790984941,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.74,
+              "slow_persistence": 0.987,
+              "fast_noise": 0.08399999999999999,
+              "slow_noise": 0.036000000000000004,
+              "stress_probability": 0.18,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 43,
+          "rmse_calibration_strikes": 8.830008415895788,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.5,
+              "slow_persistence": 0.965,
+              "fast_noise": 0.066,
+              "slow_noise": 0.05399999999999999,
+              "stress_probability": 0.18,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 2,
+          "rmse_calibration_strikes": 8.833831792376676,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.5,
+              "slow_persistence": 0.965,
+              "fast_noise": 0.10312500000000001,
+              "slow_noise": 0.08437499999999999,
+              "stress_probability": 0.09,
+              "stress_shift": 2.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 1,
+          "rmse_calibration_strikes": 8.853639255986865,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.5,
+              "slow_persistence": 0.965,
+              "fast_noise": 0.066,
+              "slow_noise": 0.05399999999999999,
+              "stress_probability": 0.09,
+              "stress_shift": 2.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 13,
+          "rmse_calibration_strikes": 8.8571423458683,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.5,
+              "slow_persistence": 0.965,
+              "fast_noise": 0.066,
+              "slow_noise": 0.05399999999999999,
+              "stress_probability": 0.04,
+              "stress_shift": 3.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 16,
+          "rmse_calibration_strikes": 8.877169624070579,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.74,
+              "slow_persistence": 0.987,
+              "fast_noise": 0.13124999999999998,
+              "slow_noise": 0.05625000000000001,
+              "stress_probability": 0.04,
+              "stress_shift": 3.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 3,
+          "rmse_calibration_strikes": 8.89271444573588,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.74,
+              "slow_persistence": 0.987,
+              "fast_noise": 0.08399999999999999,
+              "slow_noise": 0.036000000000000004,
+              "stress_probability": 0.09,
+              "stress_shift": 2.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 15,
+          "rmse_calibration_strikes": 8.895361902534466,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.74,
+              "slow_persistence": 0.987,
+              "fast_noise": 0.08399999999999999,
+              "slow_noise": 0.036000000000000004,
+              "stress_probability": 0.04,
+              "stress_shift": 3.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 10,
+          "rmse_calibration_strikes": 8.900674787877128,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.74,
+              "slow_persistence": 0.987,
+              "fast_noise": 0.13124999999999998,
+              "slow_noise": 0.05625000000000001,
+              "stress_probability": 0.09,
+              "stress_shift": 2.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 4,
+          "rmse_calibration_strikes": 8.96862378552542,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.74,
+              "slow_persistence": 0.987,
+              "fast_noise": 0.13124999999999998,
+              "slow_noise": 0.05625000000000001,
+              "stress_probability": 0.09,
+              "stress_shift": 2.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 26,
+          "rmse_calibration_strikes": 9.106862717840603,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.5,
+              "slow_persistence": 0.965,
+              "fast_noise": 0.10312500000000001,
+              "slow_noise": 0.08437499999999999,
+              "stress_probability": 0.3,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 47,
+          "rmse_calibration_strikes": 9.126436969179881,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.9,
+              "slow_persistence": 0.995,
+              "fast_noise": 0.048,
+              "slow_noise": 0.072,
+              "stress_probability": 0.18,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 27,
+          "rmse_calibration_strikes": 9.13577377436077,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.74,
+              "slow_persistence": 0.987,
+              "fast_noise": 0.08399999999999999,
+              "slow_noise": 0.036000000000000004,
+              "stress_probability": 0.3,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 25,
+          "rmse_calibration_strikes": 9.137361389680226,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.5,
+              "slow_persistence": 0.965,
+              "fast_noise": 0.066,
+              "slow_noise": 0.05399999999999999,
+              "stress_probability": 0.3,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 41,
+          "rmse_calibration_strikes": 9.150193008916188,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.9,
+              "slow_persistence": 0.995,
+              "fast_noise": 0.048,
+              "slow_noise": 0.072,
+              "stress_probability": 0.18,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 23,
+          "rmse_calibration_strikes": 9.198154708780761,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.9,
+              "slow_persistence": 0.995,
+              "fast_noise": 0.048,
+              "slow_noise": 0.072,
+              "stress_probability": 0.04,
+              "stress_shift": 3.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 33,
+          "rmse_calibration_strikes": 9.19980511536218,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.74,
+              "slow_persistence": 0.987,
+              "fast_noise": 0.08399999999999999,
+              "slow_noise": 0.036000000000000004,
+              "stress_probability": 0.3,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 28,
+          "rmse_calibration_strikes": 9.209254752984952,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.74,
+              "slow_persistence": 0.987,
+              "fast_noise": 0.13124999999999998,
+              "slow_noise": 0.05625000000000001,
+              "stress_probability": 0.3,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 11,
+          "rmse_calibration_strikes": 9.231599474855429,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.9,
+              "slow_persistence": 0.995,
+              "fast_noise": 0.048,
+              "slow_noise": 0.072,
+              "stress_probability": 0.09,
+              "stress_shift": 2.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 17,
+          "rmse_calibration_strikes": 9.233641354447865,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.9,
+              "slow_persistence": 0.995,
+              "fast_noise": 0.048,
+              "slow_noise": 0.072,
+              "stress_probability": 0.04,
+              "stress_shift": 3.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 32,
+          "rmse_calibration_strikes": 9.248091856575368,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.5,
+              "slow_persistence": 0.965,
+              "fast_noise": 0.10312500000000001,
+              "slow_noise": 0.08437499999999999,
+              "stress_probability": 0.3,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 5,
+          "rmse_calibration_strikes": 9.263611668558484,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.9,
+              "slow_persistence": 0.995,
+              "fast_noise": 0.048,
+              "slow_noise": 0.072,
+              "stress_probability": 0.09,
+              "stress_shift": 2.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 34,
+          "rmse_calibration_strikes": 9.267144326853742,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.74,
+              "slow_persistence": 0.987,
+              "fast_noise": 0.13124999999999998,
+              "slow_noise": 0.05625000000000001,
+              "stress_probability": 0.3,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 31,
+          "rmse_calibration_strikes": 9.332652781817842,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.5,
+              "slow_persistence": 0.965,
+              "fast_noise": 0.066,
+              "slow_noise": 0.05399999999999999,
+              "stress_probability": 0.3,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 48,
+          "rmse_calibration_strikes": 9.384556516430774,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.9,
+              "slow_persistence": 0.995,
+              "fast_noise": 0.07500000000000001,
+              "slow_noise": 0.11249999999999999,
+              "stress_probability": 0.18,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 42,
+          "rmse_calibration_strikes": 9.39570239238128,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.9,
+              "slow_persistence": 0.995,
+              "fast_noise": 0.07500000000000001,
+              "slow_noise": 0.11249999999999999,
+              "stress_probability": 0.18,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 24,
+          "rmse_calibration_strikes": 9.450233669210458,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.9,
+              "slow_persistence": 0.995,
+              "fast_noise": 0.07500000000000001,
+              "slow_noise": 0.11249999999999999,
+              "stress_probability": 0.04,
+              "stress_shift": 3.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 29,
+          "rmse_calibration_strikes": 9.454072201129659,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.9,
+              "slow_persistence": 0.995,
+              "fast_noise": 0.048,
+              "slow_noise": 0.072,
+              "stress_probability": 0.3,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 35,
+          "rmse_calibration_strikes": 9.4621379001181,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.9,
+              "slow_persistence": 0.995,
+              "fast_noise": 0.048,
+              "slow_noise": 0.072,
+              "stress_probability": 0.3,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 18,
+          "rmse_calibration_strikes": 9.470963132223332,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.9,
+              "slow_persistence": 0.995,
+              "fast_noise": 0.07500000000000001,
+              "slow_noise": 0.11249999999999999,
+              "stress_probability": 0.04,
+              "stress_shift": 3.0,
+              "stress_scale": 1.0
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 12,
+          "rmse_calibration_strikes": 9.591390185211207,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.9,
+              "slow_persistence": 0.995,
+              "fast_noise": 0.07500000000000001,
+              "slow_noise": 0.11249999999999999,
+              "stress_probability": 0.09,
+              "stress_shift": 2.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 6,
+          "rmse_calibration_strikes": 9.608379000088966,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.9,
+              "slow_persistence": 0.995,
+              "fast_noise": 0.07500000000000001,
+              "slow_noise": 0.11249999999999999,
+              "stress_probability": 0.09,
+              "stress_shift": 2.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 30,
+          "rmse_calibration_strikes": 9.853907223533698,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": -0.0006267858003902518,
+              "fast_persistence": 0.9,
+              "slow_persistence": 0.995,
+              "fast_noise": 0.07500000000000001,
+              "slow_noise": 0.11249999999999999,
+              "stress_probability": 0.3,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        },
+        {
+          "id": 36,
+          "rmse_calibration_strikes": 9.871622710928348,
+          "spec": {
+            "physical_scale": 1.0,
+            "risk": {
+              "level": 0.19937321419960974,
+              "fast_persistence": 0.9,
+              "slow_persistence": 0.995,
+              "fast_noise": 0.07500000000000001,
+              "slow_noise": 0.11249999999999999,
+              "stress_probability": 0.3,
+              "stress_shift": 1.0,
+              "stress_scale": 1.6
+            },
+            "error_sd": 0.24,
+            "error_corr": 0.55,
+            "physical_override": null
+          }
+        }
+      ],
+      "validation": [
+        {
+          "id": 22,
+          "rmse": 15.015105897632298,
+          "training_rmse": 8.795599001220218
+        },
+        {
+          "id": 8,
+          "rmse": 15.022242133922548,
+          "training_rmse": 8.776370058449753
+        },
+        {
+          "id": 20,
+          "rmse": 15.11665154759116,
+          "training_rmse": 8.669083440628365
+        },
+        {
+          "id": 46,
+          "rmse": 15.137101115376353,
+          "training_rmse": 8.75341864771832
+        },
+        {
+          "id": 44,
+          "rmse": 15.274346601834043,
+          "training_rmse": 8.664631993626667
+        },
+        {
+          "id": 14,
+          "rmse": 15.457984457166866,
+          "training_rmse": 8.751299916940697
+        },
+        {
+          "id": 38,
+          "rmse": 15.519849764580567,
+          "training_rmse": 8.691400997331424
+        },
+        {
+          "id": 45,
+          "rmse": 16.031247439296713,
+          "training_rmse": 8.779656243711164
+        }
+      ],
+      "selected_id": 22,
+      "validation_rmse": 15.015105897632298,
+      "spec": {
+        "physical_scale": 1.0,
+        "risk": {
+          "level": 0.19937321419960974,
+          "fast_persistence": 0.74,
+          "slow_persistence": 0.987,
+          "fast_noise": 0.13124999999999998,
+          "slow_noise": 0.05625000000000001,
+          "stress_probability": 0.04,
+          "stress_shift": 3.0,
+          "stress_scale": 1.0
+        },
+        "error_sd": 0.24,
+        "error_corr": 0.55,
+        "physical_override": null
+      }
+    }
+  }
+}

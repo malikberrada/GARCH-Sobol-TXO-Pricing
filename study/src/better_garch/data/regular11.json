@@ -1,0 +1,21 @@
+{
+  "day": "2026-12-11",
+  "spot": 36814.39,
+  "rows": 243,
+  "sha256": "399390c721e7665bdc7a8562ce84a8e448dc2ec00067f8430690a31ae4df4aad",
+  "sources": {
+    "opt_202612_11": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2026%2F12%2F11&queryEndDate=2026%2F12%2F11",
+      "sha256": "4a54ca05c5b1faf56b1fea03d269656104cf281e030f0e9667652e656efa1a1e"
+    },
+    "spot_202612": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20261201&response=json",
+      "sha256": "0666eb139f7f1fd6c373d9d1644d019399c132ce6ab737b6896cf36f6eb0b994"
+    },
+    "holiday_2026": {
+      "url": "https://www.twse.com.tw/rwd/en/holidaySchedule/holidaySchedule?date=20260101&response=json",
+      "sha256": "96071d94b6c2b6054ddae60515cbedb790d51d3fdf0a50a251036bce9999d07a"
+    }
+  },
+  "licence": "Taiwan Open Government Data License 1.0, TAIFEX and TWSE, transformed quotes"
+}

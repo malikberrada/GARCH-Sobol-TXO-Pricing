@@ -1,0 +1,8 @@
+{
+  "stratum_mass_error": 4.440892098500626e-16,
+  "max_quad_error_per_forward": 1.1718220357427589e-07,
+  "gauss_hermite_64_vs_96": 1.9110581173098495e-13,
+  "nested_up_to_two": 8.673617379884035e-19,
+  "unchanged_gaussian_or_one_step": 0.0,
+  "gpu_vs_cpu": null
+}

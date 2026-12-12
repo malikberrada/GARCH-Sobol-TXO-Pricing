@@ -1,0 +1,45 @@
+{
+  "version": "0.6.0",
+  "status": "separate secondary study, local commitment, no public timestamp",
+  "dates": [
+    "2027-01-01",
+    "2027-06-30",
+    "2027-07-01"
+  ],
+  "tz": "Asia/Taipei",
+  "bridge_only": "2026-12-11 to 2026-12-31",
+  "model": "TwoSpeed",
+  "models": [
+    "HN",
+    "HT",
+    "OneSpeed",
+    "TwoSpeed",
+    "Collapsed",
+    "AfterFit"
+  ],
+  "family": "5 simultaneous contrasts, primary RMSE in points at midquote, common rule",
+  "decision": "Positive simultaneous lower limits vs both references AND all three speed controls, for every block length, at least 40 dates. Raw is descriptive only.",
+  "rule": "0.75 previous common + 0.25 new common; month fallback December 2026, training of new smoother through 2025-12-31",
+  "quotes": "regular reserved TXO puts, K/F in [0.93,1), 1-5 sessions, original filters",
+  "backend": "CPU high, seed 7841",
+  "Bootstrap": "paired dates, 10000 circular draws, blocks 5/2/10/20; PRNG seed 501209+block",
+  "files": {
+    "competition6.py": "f4662d916c32c86b3d6e6b48364fc728dae3f18490a3e457f7736ee1398187c9",
+    "confirm6.py": "7e91fcddbbc542badf24b650048ce23564eeb32ca20149847ad45e721d56ec88",
+    "curves6.py": "f5b7711ef57e2c4c916cd380d2f8de07abb48a3c1a2d512fb0179c9c2ad2a89d",
+    "data/fit6.json": "65cc25fa5ef5d09ff65ddede9520690f0e6ed73741f373c64c1ba8eff4ff86cf",
+    "data/prospective_lock.json": "4953786960f7a7a47fa1438c56fa38a08dfceda941427000142b46170dcc3429",
+    "data/regular11.csv.gz": "399390c721e7665bdc7a8562ce84a8e448dc2ec00067f8430690a31ae4df4aad",
+    "data/regular11.json": "efa85a105207a9cdcb6e9b740e1f3d2e853f72a8c37a08680678e46005fc6c62",
+    "folds6.py": "afeaeb5735cc41c843a3b326c6707bb73d8c5e7ac37ef7040aefdc5ed7bcc515",
+    "history6.py": "aeeb066e8a7520b20623c5a10033b5367e3a3edf78e23acaac5e1efb169fe5c6",
+    "learn6.py": "9eca5a8c55254aa6d4d323acccef8e5da7d7e1860ac82388c08343eb9a4c2106",
+    "path6.py": "10239bd0388edcbd801b317f5fcc3de120b7ef48634764d4e96f86d1c8cf65f5",
+    "pilot6.py": "50505d812a3d41ff0579437e8f3a0e5df2868e9817a90807d766faabdd08f1a8",
+    "pricing6.py": "c3adc42a2d3330fc90162a20b113a23b6f7ff96295939fe62779f881a9310f56",
+    "residual6.py": "7e1e799b1bcd1690d7f8fc7e60323cfad2bcf2efe9fe95cf82469cf0ca537708",
+    "score6.py": "1faed55dc9224c52aec2f5b4ff54cf779fd913045b0516e1e341e97aee4fb789",
+    "trial6.py": "718609103fc3c364a3808cd2b23be36d639ce834931bf4ee5c464af80708f8d9",
+    "v06.py": "23d8b9f31e2d39b7ae1e86cfbf5d0b72cdc710a33c7be541a1c95bf1db3dbe3f"
+  }
+}

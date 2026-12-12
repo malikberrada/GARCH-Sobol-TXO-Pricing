@@ -1,0 +1,32 @@
+{
+  "protocol": "de373c1d379aef3aeb0f544e59ac3ca1d769b33974701d82135ad565a82bf3e9",
+  "release": "30e4456143d6974a80e0dd36ed9751c9ffc90bfe271e1fcbcbbdd3a23731fa03",
+  "backend": "cpu",
+  "python": "3.12.16",
+  "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "processor": "x86_64",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "threadpoolctl": "3.6.0",
+    "better-garch": "0.7.0"
+  },
+  "started": "2026-12-12T00:33:02.930823+00:00",
+  "audit": {
+    "fixed_test_scrambles": 24,
+    "checked_child_seeds": 640,
+    "new_strikes": 6,
+    "new_states": 4,
+    "timing_seed_range": [
+      2577763851,
+      2578419210
+    ]
+  },
+  "time_ms": 250,
+  "source_hashes": {
+    "experiment.py": "dba2053636a56d3f00649976f9354c746fdccc708ec4d8d80be3cd0edabe0d16",
+    "plan.py": "f378985c4e141267b87492dac6eb37dbcd1173ac30ad7534b83c06880ada07d4",
+    "test_engine.py": "3d6ff4f6a1dc98a55d2b35941a3ed4c99bb616fc2d17f389834cb93c39c87ad4"
+  },
+  "native_crosscheck": 0.0
+}

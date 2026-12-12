@@ -1,0 +1,17 @@
+{
+  "version": "0.7.0",
+  "scope": "pilot",
+  "engine": "C++ CPU x86_64",
+  "precision": {
+    "eval_paths": 8192,
+    "state_paths": 512,
+    "fit_paths": 512,
+    "surface_paths": 2048,
+    "seed": 7841
+  },
+  "fit_sha256": "65cc25fa5ef5d09ff65ddede9520690f0e6ed73741f373c64c1ba8eff4ff86cf",
+  "prices_sha256": "4636d5a1d74f13d38ad67cb446e76f10179a45e6ba7ac3665c6ac0791f9e2c2d",
+  "seeds": [
+    7841
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "dates": 1,
+  "quotes": 9,
+  "first": "2026-12-11",
+  "last": "2026-12-11",
+  "family_size": 5,
+  "blocks": [
+    5,
+    2,
+    10,
+    20
+  ],
+  "sufficient_dates": false,
+  "references": false,
+  "speeds": false
+}

@@ -1,0 +1,590 @@
+{
+  "sources": {
+    "spot_202001": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20200101&response=json",
+      "sha256": "56d48d50b3317fe5cd7ae0261c56d6d02c08c383c844943209c572e697ba9941"
+    },
+    "spot_202002": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20200201&response=json",
+      "sha256": "3ef982cd75f94ad1e7ae25e6ac5b647dd63b795291276a43cf0b5e007c6886c1"
+    },
+    "spot_202003": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20200301&response=json",
+      "sha256": "877ce248149e93ee6bc7085519a5e0187de7c45063a1dc1a1064937513957682"
+    },
+    "spot_202004": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20200401&response=json",
+      "sha256": "895714f4219af7f59cef47a350fdb6924fb1203dd0a1a5174f831bbff961f1dc"
+    },
+    "spot_202005": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20200501&response=json",
+      "sha256": "1d126a11e0a93ca3d844a5d83f799412f12b66ecb8b98b9ebd3313df90dc7951"
+    },
+    "spot_202006": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20200601&response=json",
+      "sha256": "9034ff4eb2eeea420574daf97bd207e2135c4b9e401f88124e2c682527c34151"
+    },
+    "spot_202007": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20200701&response=json",
+      "sha256": "ef6cae31bf17530abae3e80d9e335b2e79a8fe1c651794c28f8cd977d9eda169"
+    },
+    "spot_202008": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20200801&response=json",
+      "sha256": "89710746f072ec67e402cae9dbb21160ddc37f095cb9a06fb63488b6c26b65db"
+    },
+    "spot_202009": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20200901&response=json",
+      "sha256": "43371994d52e7855be0fb7129ed20ee0ec422e28903f6b8c8be49e5c35735b31"
+    },
+    "spot_202010": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20201001&response=json",
+      "sha256": "8ccf2b81ea1d90df70fdf8843c75df221abec1e40f7674dd0f91f6fbcee35d18"
+    },
+    "spot_202011": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20201101&response=json",
+      "sha256": "3949c56fcb7c0104ab23433556a4333076278de098ccc7cb5be4be4c08d20ae5"
+    },
+    "spot_202012": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20201201&response=json",
+      "sha256": "26cf463eb30a4a492b3f85562cec8d3870fcd93268f67c56c0738ce2d8a487f8"
+    },
+    "spot_202101": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20210101&response=json",
+      "sha256": "e9295d402a0677500f9568e31652c3d2ba9cf32eceb5d2a6dd446b7bd6be9f35"
+    },
+    "spot_202102": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20210201&response=json",
+      "sha256": "202bdace6c4ab494b14349cb3a786898eba310015fe00ed78cb8f2949b1c9c35"
+    },
+    "spot_202103": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20210301&response=json",
+      "sha256": "19759f6fc99f8e5065d8e63af81b9dfb11581cd32a4bd6b6fcaa558903540fef"
+    },
+    "spot_202104": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20210401&response=json",
+      "sha256": "b023f7f890d85114b9aba5f132cf38c28107b141dc578a6f07723e084f5aa504"
+    },
+    "spot_202105": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20210501&response=json",
+      "sha256": "b7c73b2cd5ffa3c54fa0990e2e85fd139790261fdb44419780d7246ef46dc356"
+    },
+    "spot_202106": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20210601&response=json",
+      "sha256": "d2f0f0aca3c42bbf73910d489ccc04682ee2b5e4eb0dc4938fa1640697f9594d"
+    },
+    "spot_202107": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20210701&response=json",
+      "sha256": "388487708ebac1fa474a0a3218b6bc4d998af01c168b2116aa5d2a429efe1c43"
+    },
+    "spot_202108": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20210801&response=json",
+      "sha256": "b58d025906991d74581c150b24e3b5e984407d247f2d8d266b015cf36f58a055"
+    },
+    "spot_202109": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20210901&response=json",
+      "sha256": "0738f05109e7c7f39ba77d667f3e73aed90933d8adb049d63563bfae1b6e142e"
+    },
+    "spot_202110": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20211001&response=json",
+      "sha256": "3a34d18d49103d98ab1561eda9796b3fd50fb2444c7aefbfb3a9736af9332464"
+    },
+    "spot_202111": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20211101&response=json",
+      "sha256": "a89edac80bf391ba0508eca4c5e575b02e3c6a342b36071008d2f121a360b620"
+    },
+    "spot_202112": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20211201&response=json",
+      "sha256": "467c2d74a9c220e298e96efa42e939db60ed99ae37d5011370c4fd465f411e39"
+    },
+    "spot_202201": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20220101&response=json",
+      "sha256": "31b27a81087cae672a4c7fcfe2800484cd9aba80f3856f3ddf737dd98c9a04bf"
+    },
+    "opt_202201": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2022%2F01%2F01&queryEndDate=2022%2F01%2F31",
+      "sha256": "d9cf25bea2534ff18c826a9e02b9ddaef703e8c27a02ad8e7c0f650ab9a4c7c1"
+    },
+    "cal_202201": {
+      "url": "https://www.taifex.com.tw/enl/eng5/optIndxFSP?commodityIds=2&start_year=2022&start_month=01&end_year=2022&end_month=03",
+      "sha256": "2aaad246378dae753744b18918d4ad5c0b50cf09d83cd562765d4a94c5d1227c"
+    },
+    "spot_202202": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20220201&response=json",
+      "sha256": "7c306c0786186e8d074a52e9b792a36f851b4cf34c9b8978d87cfb5095698299"
+    },
+    "opt_202202": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2022%2F02%2F01&queryEndDate=2022%2F02%2F28",
+      "sha256": "df28305545af37b8aac79313fa64d8081180875a11f900b1ba2dd552f547aaae"
+    },
+    "spot_202203": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20220301&response=json",
+      "sha256": "eaa93c869b5e4001fc700627535bb949f730a2fa85bf4e90e5be3194ccae3410"
+    },
+    "opt_202203": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2022%2F03%2F01&queryEndDate=2022%2F03%2F31",
+      "sha256": "c4430b7031870aad936ed01576d77e876876d37de81a5cf4531277190623896a"
+    },
+    "spot_202204": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20220401&response=json",
+      "sha256": "f0141a31df2d53bf4921af08cc20c1268ebd21a7d028a8897e2afec8160b29ff"
+    },
+    "opt_202204": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2022%2F04%2F01&queryEndDate=2022%2F04%2F30",
+      "sha256": "49de4bffdb1eeff6f15e8fd3e5671d6fff8fe074167d4b77112acb0b21cdd622"
+    },
+    "cal_202204": {
+      "url": "https://www.taifex.com.tw/enl/eng5/optIndxFSP?commodityIds=2&start_year=2022&start_month=04&end_year=2022&end_month=06",
+      "sha256": "36591da2cc3f9fae882c9af13a58be99f03c180ec5ca11d315ec26f8a551bb20"
+    },
+    "spot_202205": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20220501&response=json",
+      "sha256": "c25b1505200aceb9e7ce4fe809d0ebe90b7d4af0cd4f358e72b089f563d8dc53"
+    },
+    "opt_202205": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2022%2F05%2F01&queryEndDate=2022%2F05%2F31",
+      "sha256": "94f3bcfe5fa65ba967f603c226928f8b50c4e985c4587ee501e5cb9b2a923292"
+    },
+    "spot_202206": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20220601&response=json",
+      "sha256": "61538fdbe602dee0d8c3697c7d72b54f5a468a46ff7dfa825bb38c0ff2e15d63"
+    },
+    "opt_202206": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2022%2F06%2F01&queryEndDate=2022%2F06%2F30",
+      "sha256": "563d76bf65190991f59d36258160e0ce9886148f755bff0b4857ab77479958f7"
+    },
+    "spot_202207": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20220701&response=json",
+      "sha256": "8504920738e2638bc8a66d20e60df267dcf8d1b69fadad84ad10c0bd3eb55734"
+    },
+    "opt_202207": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2022%2F07%2F01&queryEndDate=2022%2F07%2F31",
+      "sha256": "264ec1617322f7ae55da920cd4899e1aa7fee488e5a2d074202c79cf017f20d2"
+    },
+    "cal_202207": {
+      "url": "https://www.taifex.com.tw/enl/eng5/optIndxFSP?commodityIds=2&start_year=2022&start_month=07&end_year=2022&end_month=09",
+      "sha256": "333d8117d064f1a499eb4ab576bac880c6e9aec1e422a9351e3baa86ff8fd65b"
+    },
+    "spot_202208": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20220801&response=json",
+      "sha256": "9c30d35c79c88f05ee26707f79fa38ce01f0aa8c368ec5fd25958273a25eac86"
+    },
+    "opt_202208": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2022%2F08%2F01&queryEndDate=2022%2F08%2F31",
+      "sha256": "f5588377ff0928e5fee51869d4777878321a5cb7826cfebe355e2d2e1074f4f5"
+    },
+    "spot_202209": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20220901&response=json",
+      "sha256": "b1eb04a66dd24c0770c9f33ccdee25abebf7b9954eb1dcfe1a6a5e8bed3c5bb2"
+    },
+    "opt_202209": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2022%2F09%2F01&queryEndDate=2022%2F09%2F30",
+      "sha256": "2ed1188f48e23dc09a6901e20d1e3ada3736f29033a4ec0dc9556e150e511ab9"
+    },
+    "spot_202210": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20221001&response=json",
+      "sha256": "e795fdae7a6d2f7f8cfd999bbae5ee8499328535fcc8b72fee3d2ec4c3019ebd"
+    },
+    "opt_202210": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2022%2F10%2F01&queryEndDate=2022%2F10%2F31",
+      "sha256": "0cc35e1122d7650aa82412ed329e95ae4b5ad75d7ef0aeb7a54ea1549b2c141c"
+    },
+    "cal_202210": {
+      "url": "https://www.taifex.com.tw/enl/eng5/optIndxFSP?commodityIds=2&start_year=2022&start_month=10&end_year=2022&end_month=12",
+      "sha256": "eafdb78f0b2a911512bbc7f47afc68d019829919b58918034cbaa42003cffa68"
+    },
+    "spot_202211": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20221101&response=json",
+      "sha256": "5cc64224b3c9effe00e27655ab58253c8b0033969b51fb420e58eb98081f60fe"
+    },
+    "opt_202211": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2022%2F11%2F01&queryEndDate=2022%2F11%2F30",
+      "sha256": "09ffb2e191de3feaffb7316f147b2a8cf42a10589a0d9bbbf3c1da9e8cfc273c"
+    },
+    "spot_202212": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20221201&response=json",
+      "sha256": "e9b42ba7dd9c7e8a4ec6c1e0fb9dfbafd5b9f5b275f0a44d600dc2a945c349aa"
+    },
+    "opt_202212": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2022%2F12%2F01&queryEndDate=2022%2F12%2F31",
+      "sha256": "b01345280d8541553af95622a313b6f5b1d8f079b82e643cefe6edf6427633af"
+    },
+    "spot_202301": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20230101&response=json",
+      "sha256": "2068e86839ce1fd9421a5013e4ddd14c8f6b205300e4ff6ead70e90fac36bd84"
+    },
+    "opt_202301": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2023%2F01%2F01&queryEndDate=2023%2F01%2F31",
+      "sha256": "918a2f2df1eccd889285da6324778fa486cfcf5ccb2ffbcffab65c57d0b3cf4b"
+    },
+    "cal_202301": {
+      "url": "https://www.taifex.com.tw/enl/eng5/optIndxFSP?commodityIds=2&start_year=2023&start_month=01&end_year=2023&end_month=03",
+      "sha256": "e65b67be82e75988cd725f529a4b527babfed6f3210c353437455c4dd6e664c8"
+    },
+    "spot_202302": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20230201&response=json",
+      "sha256": "ccbeee28e520c03af4087ed38f47f0993f6bac9c7648268948911ef5c70c635e"
+    },
+    "opt_202302": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2023%2F02%2F01&queryEndDate=2023%2F02%2F28",
+      "sha256": "f16de428801b21e294e88aeb2790890e14a339437dc5f0a960d9f5a53f085afe"
+    },
+    "spot_202303": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20230301&response=json",
+      "sha256": "7c1ce24b8f7a051d6005a8ebd93f2c702165791469828a3713eff8ef3abe7402"
+    },
+    "opt_202303": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2023%2F03%2F01&queryEndDate=2023%2F03%2F31",
+      "sha256": "2d83793db9a64754fc09a5b581ce7c31566abb4f42ffb1075aa059c35468725f"
+    },
+    "spot_202304": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20230401&response=json",
+      "sha256": "413682af91dabeceab2dd970500ade62f6b807b8e08110b0b61daac6bfb13c12"
+    },
+    "opt_202304": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2023%2F04%2F01&queryEndDate=2023%2F04%2F30",
+      "sha256": "607fbc1bf0425088620ad9e1cd9739c2a7660fb48da50d1f8fa556a162fd0ba7"
+    },
+    "cal_202304": {
+      "url": "https://www.taifex.com.tw/enl/eng5/optIndxFSP?commodityIds=2&start_year=2023&start_month=04&end_year=2023&end_month=06",
+      "sha256": "b6f8891760c863b475f2749e3d619157aebe654c13d17f3a4088c75938464069"
+    },
+    "spot_202305": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20230501&response=json",
+      "sha256": "0ed74739e6f57eb65e9359f994ac0460d06d5f3dc4a6b488af689506f5ed422a"
+    },
+    "opt_202305": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2023%2F05%2F01&queryEndDate=2023%2F05%2F31",
+      "sha256": "ce9b9c3fe662ccaf39b0702db5acff97add6dce321016b51f33163df0df9743c"
+    },
+    "spot_202306": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20230601&response=json",
+      "sha256": "981fe85e5052853c4c523f0869624ae2ae92cfb185800d5a3a04c3c54d3f8ad6"
+    },
+    "opt_202306": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2023%2F06%2F01&queryEndDate=2023%2F06%2F30",
+      "sha256": "7839ee99abd2e167ab19893a1252e99a2d930b2ab59db8e12e4840f899ddd88b"
+    },
+    "spot_202307": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20230701&response=json",
+      "sha256": "990b3b78d0359c9f739ee588e9b9c4f6df5d2c45290536b33b241faffab92db7"
+    },
+    "opt_202307": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2023%2F07%2F01&queryEndDate=2023%2F07%2F31",
+      "sha256": "af2fd08ea858a5e69860252243a5d19a9b1abe9660e9eee7796316b438592b5b"
+    },
+    "cal_202307": {
+      "url": "https://www.taifex.com.tw/enl/eng5/optIndxFSP?commodityIds=2&start_year=2023&start_month=07&end_year=2023&end_month=09",
+      "sha256": "6f41fee1b970e75014cdda29595adb780d2dc8dd078a93942fbdd06e8341e076"
+    },
+    "spot_202308": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20230801&response=json",
+      "sha256": "b916f0cff7290cdb588d0cbb885358f44f3d3ccb591c2820fad72126777f82af"
+    },
+    "opt_202308": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2023%2F08%2F01&queryEndDate=2023%2F08%2F31",
+      "sha256": "bf8303d39378fa74c430b105b6d53917d266920167eef090d9b6befe430fe257"
+    },
+    "spot_202309": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20230901&response=json",
+      "sha256": "9ffe125f1cb408f745f964ef3e01ae445612d03d2c7f73323152b9c86e6da4da"
+    },
+    "opt_202309": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2023%2F09%2F01&queryEndDate=2023%2F09%2F30",
+      "sha256": "e0cc941fb98def3d2729f728e6398343243d1dbdab110a24e73daee54b49aab7"
+    },
+    "spot_202310": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20231001&response=json",
+      "sha256": "03b0a205149032c538d4a0fd1df0bf456e7cb4df959d59d9fb8c105df723fced"
+    },
+    "opt_202310": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2023%2F10%2F01&queryEndDate=2023%2F10%2F31",
+      "sha256": "a81863a83ff50112ba6d028ef946ba7f6f29bc931012582ba9d945ec9d11177d"
+    },
+    "cal_202310": {
+      "url": "https://www.taifex.com.tw/enl/eng5/optIndxFSP?commodityIds=2&start_year=2023&start_month=10&end_year=2023&end_month=12",
+      "sha256": "251f3d7e0e19a442f2570983d30068d9622f02c896a1627f46067279865f76d4"
+    },
+    "spot_202311": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20231101&response=json",
+      "sha256": "b5f896812e60be5f64b1c7ea5996bbaa9330fd5eb3fdd6076682b993197753eb"
+    },
+    "opt_202311": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2023%2F11%2F01&queryEndDate=2023%2F11%2F30",
+      "sha256": "50de0857f0c47daaed73033cfafcaa8d85a210aca711414b46fc30b704b26b30"
+    },
+    "spot_202312": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20231201&response=json",
+      "sha256": "54da3ad76bce90622d9265cd9292f08b311583bdef767da02e45690dd6c4d070"
+    },
+    "opt_202312": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2023%2F12%2F01&queryEndDate=2023%2F12%2F31",
+      "sha256": "31ee90dbff02b2c356ab0bdb3fe578ee9f6fca6a019fa83072795bac207e2b7f"
+    },
+    "spot_202401": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20240101&response=json",
+      "sha256": "13675aab4e5f3763573d2b3bf220888b533478d17c18b921ad7fb524364b6277"
+    },
+    "opt_202401": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2024%2F01%2F01&queryEndDate=2024%2F01%2F31",
+      "sha256": "f1c19d25ca7c539590c20149ad21cee25f4e690726e449921e23f8bfe0417ce8"
+    },
+    "cal_202401": {
+      "url": "https://www.taifex.com.tw/enl/eng5/optIndxFSP?commodityIds=2&start_year=2024&start_month=01&end_year=2024&end_month=03",
+      "sha256": "7e26d9df317293432dd22c4012e71ab659a9cb48050e2536c1502312f7685c16"
+    },
+    "spot_202402": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20240201&response=json",
+      "sha256": "fd4f00f87add203222f151549a31b6770bf6034c2effb8ba37488208f5822dda"
+    },
+    "opt_202402": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2024%2F02%2F01&queryEndDate=2024%2F02%2F29",
+      "sha256": "8278703fac2fd91ff4b74c0cca9d913214b323f9655720d08a57493455240e08"
+    },
+    "spot_202403": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20240301&response=json",
+      "sha256": "06f6f8ef650082a1fb3fddb33df3459e2d21d4262f11b740497a4b4f0dd6e3e8"
+    },
+    "opt_202403": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2024%2F03%2F01&queryEndDate=2024%2F03%2F31",
+      "sha256": "a7afaa614364f1ffa5d0d0d19d38780a1568accb13982dcb87d012a9f47f3985"
+    },
+    "spot_202404": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20240401&response=json",
+      "sha256": "fc910f68ae72c64942ae593db90f4f0737b42a053074f0733ddb4a3690a2ac19"
+    },
+    "opt_202404": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2024%2F04%2F01&queryEndDate=2024%2F04%2F30",
+      "sha256": "e1c66cce84ded103838a4baa53c9661bd4b3c306d7d6f85710c488f01db1000d"
+    },
+    "cal_202404": {
+      "url": "https://www.taifex.com.tw/enl/eng5/optIndxFSP?commodityIds=2&start_year=2024&start_month=04&end_year=2024&end_month=06",
+      "sha256": "55e84cd7572d059c44ac84757ba6962a0028655a0561c44d1e1ee7fe619a6afd"
+    },
+    "spot_202405": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20240501&response=json",
+      "sha256": "b8b4eb0c70264e0ebeeba9ae00cfb602bd06b6c9117822c209ceb3559a37f378"
+    },
+    "opt_202405": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2024%2F05%2F01&queryEndDate=2024%2F05%2F31",
+      "sha256": "0ef84b1871db39234e6378f54fe1d4b611e7618f8999bf96bb3bfe8a1729404d"
+    },
+    "spot_202406": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20240601&response=json",
+      "sha256": "1776756501949d965c18944455bd45ae71631e755f26a33730dd3c2d57d49e51"
+    },
+    "opt_202406": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2024%2F06%2F01&queryEndDate=2024%2F06%2F30",
+      "sha256": "8c501feab5681cf794b3cdaa4a6914f05b12d79a1daa629431620cce5df01f03"
+    },
+    "spot_202407": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20240701&response=json",
+      "sha256": "a61f22c99c625719e59b84c58d4544f748c541f3f86e8db55e05de4e5e421715"
+    },
+    "opt_202407": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2024%2F07%2F01&queryEndDate=2024%2F07%2F31",
+      "sha256": "11bb3fa7eca5c36c7a4340262b036ebc895c76cd1e8caf7da478da3a80ef2321"
+    },
+    "cal_202407": {
+      "url": "https://www.taifex.com.tw/enl/eng5/optIndxFSP?commodityIds=2&start_year=2024&start_month=07&end_year=2024&end_month=09",
+      "sha256": "e725f2ac82d2164f91c19e7b0ed50d1e8a53da559568380c41d8a26cd2409e15"
+    },
+    "spot_202408": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20240801&response=json",
+      "sha256": "033598e146e3534f2461df27848eb2806d084392430a302b676df1d8e70d623a"
+    },
+    "opt_202408": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2024%2F08%2F01&queryEndDate=2024%2F08%2F31",
+      "sha256": "93f211dd8b77e6d59898d0bc7f9b151d47ed35b08705c7484b899d089b5198ed"
+    },
+    "spot_202409": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20240901&response=json",
+      "sha256": "74b0d8418dccc36dbf242eedd675622c680e67202b3cd592e4e9e4abccc6be4b"
+    },
+    "opt_202409": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2024%2F09%2F01&queryEndDate=2024%2F09%2F30",
+      "sha256": "1fbc719e0b78f40ed3a4da7bae790523173038c9705f0da5b31434f4724c046d"
+    },
+    "spot_202410": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20241001&response=json",
+      "sha256": "6a56b201acd1423cfe3503b31a1d7d604f59c5f6f7300f36c6aa45cdc1d0d622"
+    },
+    "opt_202410": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2024%2F10%2F01&queryEndDate=2024%2F10%2F31",
+      "sha256": "b69802aa11f0016786f51eb56fd4bb971da8fd5bc231d4d0a2320b8946913fa0"
+    },
+    "cal_202410": {
+      "url": "https://www.taifex.com.tw/enl/eng5/optIndxFSP?commodityIds=2&start_year=2024&start_month=10&end_year=2024&end_month=12",
+      "sha256": "17926891998cb5833a9a0235595089e35e7295890a42dda14cdbc88353ff05a8"
+    },
+    "spot_202411": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20241101&response=json",
+      "sha256": "1afe55ff0b45d27a0c216477d2f193697277590a76209eef26fe0211112988d6"
+    },
+    "opt_202411": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2024%2F11%2F01&queryEndDate=2024%2F11%2F30",
+      "sha256": "982cb6075d26b1d5c375a566831969b32c23dda2977af2641b9784c24c972076"
+    },
+    "spot_202412": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20241201&response=json",
+      "sha256": "da7aa34a0deb9f041faf8ec5343a40c9af361409f8dfd972d862c7111a02c6ae"
+    },
+    "opt_202412": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2024%2F12%2F01&queryEndDate=2024%2F12%2F31",
+      "sha256": "ed30fe1984cc917d471794e2538e261a345d412691ab205798460e7ccaba8273"
+    },
+    "spot_202501": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20250101&response=json",
+      "sha256": "e338f95d5c3260e06f7072f2eef5b135e3e1bfaaab5dede13f73d3b2c5856f73"
+    },
+    "opt_202501": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2025%2F01%2F01&queryEndDate=2025%2F01%2F31",
+      "sha256": "b44deab7e5ba305c77059580a52964c15259db4a8493d63d9f22b5995fa92dc7"
+    },
+    "cal_202501": {
+      "url": "https://www.taifex.com.tw/enl/eng5/optIndxFSP?commodityIds=2&start_year=2025&start_month=01&end_year=2025&end_month=03",
+      "sha256": "8c7a375dda39acd13d50c4f81e79064b63218e8f52decf80a46eae9bd5fdcba8"
+    },
+    "spot_202502": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20250201&response=json",
+      "sha256": "6e45b9c3086b6dd2916639795a125eb0a84c213032921861a399e407bbee872c"
+    },
+    "opt_202502": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2025%2F02%2F01&queryEndDate=2025%2F02%2F28",
+      "sha256": "ab6dbcc22aae4a7a96a962e071b447e5e791ed74df39c296dcf82bae14be19c8"
+    },
+    "spot_202503": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20250301&response=json",
+      "sha256": "17671eea49dbce7848236917c1fbf6055fac946f01bb71549929cc7c2b39b1c9"
+    },
+    "opt_202503": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2025%2F03%2F01&queryEndDate=2025%2F03%2F31",
+      "sha256": "2659f3b741bf2922223417ac8c6741fa4fe7ca9ce549ccf2d3faddb129bd0bf0"
+    },
+    "spot_202504": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20250401&response=json",
+      "sha256": "1bcb849a38cffd4fd6e7fd2cdd95227db288cce8ac0a53c47b191cb808e2af1d"
+    },
+    "opt_202504": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2025%2F04%2F01&queryEndDate=2025%2F04%2F30",
+      "sha256": "0bafc0fa14d0e39c379b64d47a0b490476f54f69b833a77c08ffa6e16cb46178"
+    },
+    "cal_202504": {
+      "url": "https://www.taifex.com.tw/enl/eng5/optIndxFSP?commodityIds=2&start_year=2025&start_month=04&end_year=2025&end_month=06",
+      "sha256": "006eb322bf8a698eb0c7b03038fb23d7ef1a6db1ec11c1749650ec74788439b9"
+    },
+    "spot_202505": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20250501&response=json",
+      "sha256": "42909ac7c9b2f0f06f54e43fe6469a8a4785c1dbd59e63d5036ecdb86d0dba94"
+    },
+    "opt_202505": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2025%2F05%2F01&queryEndDate=2025%2F05%2F31",
+      "sha256": "eee205df647c8c7f253f99650804df869bbd6b88dde7fd3c6b5cd6ada0256bd8"
+    },
+    "spot_202506": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20250601&response=json",
+      "sha256": "70467ce29658af701be8a83bb6eee2f15e36f2a84ef88d174122a4e88129253e"
+    },
+    "opt_202506": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2025%2F06%2F01&queryEndDate=2025%2F06%2F30",
+      "sha256": "a832285b57dbc5ad28e469a747049d53186db9fa414aefa0044a331991033f71"
+    },
+    "spot_202507": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20250701&response=json",
+      "sha256": "28067971ba23ed100fc3d64f226dafff653964c8c495fdb8e90b5aa9bc20e7e5"
+    },
+    "opt_202507": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2025%2F07%2F01&queryEndDate=2025%2F07%2F31",
+      "sha256": "81299a99c5c9cb6ea45b721b462b5e7244f0fec5b5aa7c3af19ca583ce7458f4"
+    },
+    "cal_202507": {
+      "url": "https://www.taifex.com.tw/enl/eng5/optIndxFSP?commodityIds=2&start_year=2025&start_month=07&end_year=2025&end_month=09",
+      "sha256": "e926ae1233c59f2768063bf21280b5161836cc57a117b2b94d0afe0766f42d7f"
+    },
+    "spot_202508": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20250801&response=json",
+      "sha256": "c3377d5da2055cb0d4a02b2d51e06d7c0fc20a34c01a573bc906242e2c61a532"
+    },
+    "opt_202508": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2025%2F08%2F01&queryEndDate=2025%2F08%2F31",
+      "sha256": "ead8f5404f106643ac57e8672a90a4d17f3e69e42b3d06eeed5fbf9cb73735cf"
+    },
+    "spot_202509": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20250901&response=json",
+      "sha256": "307b6f6f27892ac4a0b3d9f65e10e7cc0d6a5404241c696fc4d657671730da66"
+    },
+    "opt_202509": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2025%2F09%2F01&queryEndDate=2025%2F09%2F30",
+      "sha256": "27bdd877c432846d2e68c8afab46f8ed82c51d0eb9df27a7d4a16c97d864e574"
+    },
+    "spot_202510": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20251001&response=json",
+      "sha256": "6199afc9cd0f332bf837d36efe67b0709a8c91257f847894b288cc3fcc2b63b5"
+    },
+    "opt_202510": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2025%2F10%2F01&queryEndDate=2025%2F10%2F31",
+      "sha256": "108f94a8db5ccc67727c6f8a271de0218b8957b5aee406904abe0acd7edc7c5a"
+    },
+    "cal_202510": {
+      "url": "https://www.taifex.com.tw/enl/eng5/optIndxFSP?commodityIds=2&start_year=2025&start_month=10&end_year=2025&end_month=12",
+      "sha256": "3fd5e70a0ebdbe769798c1f5aa7fff3b8c419694e1c02839f4d9a91ae54e2f57"
+    },
+    "spot_202511": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20251101&response=json",
+      "sha256": "92081b688e58e29c5e9e1defc8fc3ea6908d73a851dbfa1f0ca58cdbf018a2fe"
+    },
+    "opt_202511": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2025%2F11%2F01&queryEndDate=2025%2F11%2F30",
+      "sha256": "f1d76996bcc124f5e6af77b58eb45b82aed0c870ec44b454463ec342be912ca7"
+    },
+    "spot_202512": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20251201&response=json",
+      "sha256": "a2c3ff5d67cbaaa85e34dc13ce60119be36680d2311fdbaf693440255c999cd7"
+    },
+    "opt_202512a": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2025%2F12%2F01&queryEndDate=2025%2F12%2F15",
+      "sha256": "61a8174b50eeb71f36b16c9b6bc74a879102625ddd7dbb1fe4ac7feab08a3517"
+    },
+    "opt_202512b": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2025%2F12%2F16&queryEndDate=2025%2F12%2F31",
+      "sha256": "352a1ba1574eedd9710d5a0ebd046137a331febd3967b8dfd1e2ac68f1baeda1"
+    },
+    "spot_202601": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20260101&response=json",
+      "sha256": "92bfa8344f7a7c4e7b3e7b89e9d78ed3c336660698753f72fea61f44aa5e396c"
+    },
+    "cal_202601": {
+      "url": "https://www.taifex.com.tw/enl/eng5/optIndxFSP?commodityIds=2&start_year=2026&start_month=01&end_year=2026&end_month=03",
+      "sha256": "67c7d769ac1810d91dbb4fe7c81add98b0380232cd8ae406a7876cbe6e802c86"
+    },
+    "holiday_2022": {
+      "url": "https://www.twse.com.tw/rwd/en/holidaySchedule/holidaySchedule?date=20220101&response=json",
+      "sha256": "2cdfc98de47b42bf1ee4c6b98ddcc9840cfc762de79484aa2c726beabc049753"
+    },
+    "holiday_2023": {
+      "url": "https://www.twse.com.tw/rwd/en/holidaySchedule/holidaySchedule?date=20230101&response=json",
+      "sha256": "0a16bc11be19f7e10ba2c1c5eb382ac24af4b2475643db25e70f0ce27daefc75"
+    },
+    "holiday_2024": {
+      "url": "https://www.twse.com.tw/rwd/en/holidaySchedule/holidaySchedule?date=20240101&response=json",
+      "sha256": "50884d1162170df07034a00ea836f944077162f957456b7d90d9d6a2a1d417e6"
+    },
+    "holiday_2025": {
+      "url": "https://www.twse.com.tw/rwd/en/holidaySchedule/holidaySchedule?date=20250101&response=json",
+      "sha256": "0063c9653f62810f62cd8d927483a8f84bb6b588f4ea89a53e79e95b7b66a39c"
+    },
+    "holiday_2026": {
+      "url": "https://www.twse.com.tw/rwd/en/holidaySchedule/holidaySchedule?date=20260101&response=json",
+      "sha256": "96071d94b6c2b6054ddae60515cbedb790d51d3fdf0a50a251036bce9999d07a"
+    }
+  },
+  "sha256": {
+    "spot.csv.gz": "86eb83297670978e4b75733de8138807761a1a4135eeee9d3ede150539d3da5b",
+    "quotes.csv.gz": "6eee325b340583c04825d1c96ab6d1472f11e3a17d2a79efbb7a4f7553341ad6"
+  },
+  "audit": {
+    "expiry_calendar_disagreements": 2,
+    "few_forward_pairs": 56
+  },
+  "rows": 23103,
+  "license": "Open Government Data License, version 1.0, Taiwan"
+}

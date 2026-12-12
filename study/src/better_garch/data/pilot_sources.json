@@ -1,0 +1,9 @@
+{
+  "day": "2026-12-11",
+  "asof": "2026-12-10",
+  "source": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2026%2F12%2F11&queryEndDate=2026%2F12%2F11",
+  "sha256_raw": "f3c458be4fea52d99c52e698d3ed3915da37acabdf61a9ec3220a291516c1ded",
+  "sha256": "75fcd0927cd4e236ec8bba2a3b1c08eda664d62de858ac4e7689a51e7658bbcd",
+  "rows": 233,
+  "licence": "Taiwan Open Government Data License 1.0"
+}

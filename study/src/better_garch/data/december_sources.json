@@ -1,0 +1,37 @@
+{
+  "base_sha256": {
+    "books.csv.gz": "8716af4ec3f537817120f070e75cd8d6ff274983285cd01a86ae761fc4022740",
+    "spot_v2.csv.gz": "5e7f93ff561eae31aebbf2ac032717a04baa5299258ff50d65e8686d3ecb8080"
+  },
+  "raw": {
+    "spot_202612": {
+      "url": "https://www.twse.com.tw/rwd/en/TAIEX/MI_5MINS_HIST?date=20261201&response=json",
+      "sha256": "af1d0bc443b851f52f58a849643d56f78072c4aa335f8aef85589f129186e0ce"
+    },
+    "opt_202612a": {
+      "url": "https://www.taifex.com.tw/cht/3/optDataDown?down_type=1&commodity_id=TXO&queryStartDate=2026%2F12%2F01&queryEndDate=2026%2F12%2F10",
+      "sha256": "190594b444d291d79372d91368c2a77d261497b7c9ea1ff96c2de56644b0173b"
+    },
+    "holiday_2026": {
+      "url": "https://www.twse.com.tw/rwd/en/holidaySchedule/holidaySchedule?date=20260101&response=json",
+      "sha256": "96071d94b6c2b6054ddae60515cbedb790d51d3fdf0a50a251036bce9999d07a"
+    }
+  },
+  "rows": 2425,
+  "complete_december_dates": [
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
+  ],
+  "last": "2026-12-10",
+  "licence": "Taiwan Open Government Data License 1.0",
+  "sha256": {
+    "december_books.csv.gz": "d87f2a0c202b0743d67f3553d78f6749246a209008fef274c2a187e089486825",
+    "december_spot.csv.gz": "6d65e8e7006adada281cbc9c65aba6385ad6880cecdc9eb7d10d3d168d0607c6"
+  }
+}

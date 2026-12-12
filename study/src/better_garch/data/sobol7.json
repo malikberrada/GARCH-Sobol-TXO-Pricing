@@ -1,0 +1,20 @@
+{
+  "version": "0.7.0",
+  "method": "Complete scrambled Sobol net in every early stress stratum; no antithetic pairing",
+  "scope": "Retrospective numerical comparison. No change to the 0.5 or 0.6 prospective protocol.",
+  "seeds": [
+    7841,
+    1069,
+    15217,
+    45053
+  ],
+  "fit": "fit6.json coefficients held fixed; daily states and parameters recomputed by method and seed",
+  "files": {
+    "sobol7.py": "299df6a6fb02d5aac802ac8a72064a3713f0589716eae498058ccac82bf42100",
+    "validation7.py": "00af26eca91031e4eae38ab6edd08209b0f9fd2cde0305862c7bce6c158f6c83",
+    "v07.py": "4b8cd12337bf45215ed81e1bf416f5d18aed17d40ae4dc2e61ddf0705c1090ed",
+    "audit7.py": "9a7336a207f901f1ee7a8e5705e92c47454ad72ff30af236d675900e751c0ec5",
+    "panel7.py": "0c4356bd130e649da7766f6b7c05d3c1f465503037afc29562483fa8ed4a0f00",
+    "data/smile_lock6.json": "3126b25bdcac90ede2aab432001d39e5b0922034afd1f57be003c54c8ed94fad"
+  }
+}

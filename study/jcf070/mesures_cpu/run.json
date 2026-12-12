@@ -1,0 +1,44 @@
+{
+  "protocol": "de373c1d379aef3aeb0f544e59ac3ca1d769b33974701d82135ad565a82bf3e9",
+  "release": "30e4456143d6974a80e0dd36ed9751c9ffc90bfe271e1fcbcbbdd3a23731fa03",
+  "backend": "cpu",
+  "python": "3.12.16",
+  "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "processor": "x86_64",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "threadpoolctl": "3.6.0",
+    "better-garch": "0.7.0"
+  },
+  "started": "2026-12-12T00:33:02.930823+00:00",
+  "audit": {
+    "fixed_test_scrambles": 24,
+    "checked_child_seeds": 640,
+    "new_strikes": 6,
+    "new_states": 4,
+    "timing_seed_range": [
+      2577763851,
+      2578419210
+    ]
+  },
+  "time_ms": 250,
+  "source_hashes": {
+    "experiment.py": "dba2053636a56d3f00649976f9354c746fdccc708ec4d8d80be3cd0edabe0d16",
+    "plan.py": "f378985c4e141267b87492dac6eb37dbcd1173ac30ad7534b83c06880ada07d4",
+    "test_engine.py": "3d6ff4f6a1dc98a55d2b35941a3ed4c99bb616fc2d17f389834cb93c39c87ad4"
+  },
+  "native_crosscheck": 0.0,
+  "device": "C++ CPU x86_64",
+  "max_halves_error": 1.1482370609883219e-11,
+  "fixed_elapsed_s": 97.71848755200062,
+  "timing_elapsed_s": 83.10953090700059,
+  "finished": "2026-12-12T00:36:04.054157+00:00",
+  "files": {
+    "ref_draws.csv": "c21231696caefb3dba1f71bcc2ade5ebe6b91667a5054bf3cb517ee55074ccc4",
+    "halves.csv": "466dd79d246a44d0ca998931402d7e2d5d4e770924b2079b47bb2f7bb6d215ef",
+    "prices.csv": "73015dd0ad11c1aefa3ba90e7b4f6fbc61f53235fb03bd719aee60970d65850d",
+    "time_log.csv": "f38122859e561004c7dfe83047b35c62730c03a77b76bb1dec70f12ac980189d",
+    "time_prices.csv": "c9fe5a362777b05053b8d85e472762ed69b2e0213bd4a28d9b01e0d33651a3fc"
+  }
+}

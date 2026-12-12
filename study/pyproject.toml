@@ -1,0 +1,31 @@
+[build-system]
+requires = [
+    "setuptools==84.2.1",
+    "wheel==0.48.0",
+    "ziglang==0.13.0",
+    "nvidia-cuda-nvrtc-cu12==12.6.85",
+    "nvidia-cuda-nvcc-cu12==12.6.85",
+]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "better-garch"
+version = "0.7.0"
+description = "Native C++/CUDA Heston-Nandi, dynamic Hansen-Tong and two-speed mixture pricing of short-dated index options"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3", "scipy>=1.10,<2", "threadpoolctl>=3.1,<4"]
+
+[project.scripts]
+better-garch-sobol = "better_garch.v07:main"
+better-garch-smile = "better_garch.v06:main"
+better-garch-study = "better_garch.command5:main"
+better-garch = "better_garch.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["better_garch"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+better_garch = ["data/*.gz","data/*.json","data/*.md","licenses/*.txt"]

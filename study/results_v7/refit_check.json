@@ -1,0 +1,10 @@
+{
+  "max_abs_difference": 0.0,
+  "backend": "cpu",
+  "identical_catalog": true,
+  "counts": [
+    2458,
+    7996
+  ],
+  "used_for_test": "packaged coefficients"
+}

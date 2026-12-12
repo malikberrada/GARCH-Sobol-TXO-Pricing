@@ -1,0 +1,20 @@
+{
+  "version": "0.7.0",
+  "scope": "stability",
+  "engine": "C++ CPU x86_64",
+  "precision": {
+    "eval_paths": 8192,
+    "state_paths": 512,
+    "fit_paths": 512,
+    "surface_paths": 2048,
+    "seed": 7841
+  },
+  "fit_sha256": "65cc25fa5ef5d09ff65ddede9520690f0e6ed73741f373c64c1ba8eff4ff86cf",
+  "prices_sha256": "69e6d44dc8f05f02424ea919e25da1de5a7d7e8d6140a6d10139fe2b167b8299",
+  "seeds": [
+    7841,
+    1069,
+    15217,
+    45053
+  ]
+}

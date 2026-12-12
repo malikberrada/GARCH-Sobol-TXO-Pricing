@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this research software if you use the model, implementation or experiments."
+type: software
+title: "Sobol integration for two-component GARCH option pricing on the TAIEX"
+authors:
+  - family-names: Berrada
+    given-names: Abdelmalik
+version: "0.7.0"
+date-released: 2026-12-12
+repository-code: "https://github.com/malikberrada/GARCH-Sobol-TXO-Pricing"
+keywords:
+  - GARCH
+  - randomized quasi-Monte Carlo
+  - option pricing
+  - Sobol sequences
+  - TAIEX

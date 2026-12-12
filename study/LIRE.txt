@@ -1,0 +1,18 @@
+Better-GARCH 0.7.0 | Distribution compacte
+
+Cette archive contient toutes les sources de compilation, les données, les tests,
+les résultats de référence de la 0.7.0 et les fichiers des versions antérieures
+utilisés par les tests. Les autres sorties historiques ont été retirées.
+L’inventaire SHA256SUMS.json couvre cette distribution. Les sources natives,
+les modèles et les protocoles 0.5 et 0.6 sont identiques à ceux du ZIP complet.
+
+Depuis le dossier BG070, ouvrir PowerShell et exécuter
+
+.\reproduce.ps1 -Refit
+
+Pour compiler uniquement les deux wheels, exécuter
+
+.\reproduce.ps1 -WheelsOnly
+
+Si les scripts PowerShell sont désactivés, les commandes Python figurent dans README.md.
+Le fichier build_bg070.py est uniquement destiné au ZIP original.

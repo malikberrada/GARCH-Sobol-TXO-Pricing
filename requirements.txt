@@ -1,0 +1,5 @@
+-r study/requirements-reproduction.txt
+setuptools==84.2.1
+wheel==0.48.0
+packaging==26.4
+ziglang==0.13.0 ; sys_platform == "win32"
